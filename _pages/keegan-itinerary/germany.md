@@ -11,7 +11,7 @@ header:
 <div class="itinerary-story itinerary-story--field-report" data-itinerary-visit-switcher>
   <header class="itinerary-story__intro">
     <p class="itinerary-story__kicker">Germany &middot; Designed for Living</p>
-    <h2>Prosthetic Care Across Borders</h2>
+    <h2>Prosthetic Care Transcends Borders</h2>
     <p class="itinerary-story__dek">When I first mapped out my fellowship, Germany was the stop I looked forward to most. I envisioned traveling between engineering labs and prosthetics clinics in the largest biotech market in Europe, meeting with both the people who design artificial limbs and the people who fit them. At the top of my list was Duderstadt, home to Ottobock, the world’s largest manufacturer of prosthetic limbs.</p>
     <p class="itinerary-story__dek">I reached out to Ottobock well before I arrived and followed up several times, but by the time I received an invitation to Duderstadt, I was already in Turkey. Complications with my accommodations also limited how far I could travel within Germany, and several other visits I’d hoped to make fell through.</p>
     <p class="itinerary-story__dek">The two meetings that did come together were both virtual, and each took me beyond Germany in a way I hadn’t anticipated. These conversations gave me a glimpse of the people and partnerships that make prosthetic care possible across borders.</p>
@@ -91,7 +91,7 @@ Before travel to Germany is arranged, medical partners must review whether each 
 By my contact’s estimate, only about one in patients at the clinic travels from abroad, yet international and domestic patient care bring in roughly the same revenue. The international team fits a much higher proportion of advanced prostheses than you would see at a clinic serving mainly local patients. He estimated that more than 90% of the international team’s upper-limb fittings were myoelectric.
       </p>
       <p>
-When you take a step back and think about it, this actually makes a lot of sense. If a patient or ministry expects to spend upwards of €10,000 on travel and accommodation, why would they settle for a €1,800 passive prosthetic? If they opt for the €100,000 course of care instead, then, then the same trip only adds about 10% to the cost of treatment. The expense of traveling substantially shapes the international patient profile and the kind of care they come for.
+When you take a step back and think about it, this actually makes a lot of sense. If a patient or ministry expects to spend upwards of €10,000 on travel and accommodation, why would they settle for a €1,800 passive prosthetic? If they're going to invest in international care, ... ... they opt for the €100,000 course of care instead, then, then the same trip only adds about 10% to the cost of treatment. The expense of traveling substantially shapes the international patient profile and the kind of care they come for.
       </p>
       </div>
     </section>
