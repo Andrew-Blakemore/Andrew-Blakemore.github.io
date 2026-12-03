@@ -91,7 +91,13 @@ Before travel to Germany is arranged, medical partners must review whether each 
 By my contact’s estimate, only about one in patients at the clinic travels from abroad, yet international and domestic patient care bring in roughly the same revenue. The international team fits a much higher proportion of advanced prostheses than you would see at a clinic serving mainly local patients. He estimated that more than 90% of the international team’s upper-limb fittings were myoelectric.
       </p>
       <p>
-When you take a step back and think about it, this actually makes a lot of sense. If a patient or ministry expects to spend upwards of €10,000 on travel and accommodation, why would they settle for a €1,800 passive prosthetic? If they're going to invest in international care, ... ... they opt for the €100,000 course of care instead, then, then the same trip only adds about 10% to the cost of treatment. The expense of traveling substantially shapes the international patient profile and the kind of care they come for.
+When you take a step back and think about it, this actually make a lot of sense. If a patient or ministry expects to spend €10,000 on travel and accommodation alone, how easy is it to justify the trip for a €1,800 passive hand that could be fitted closer to home? The calculation looks different for someone coming for several prostheses, or for a custom arm followed by weeks of training with a therapist who specializes in teaching people to use it. If that course of care comes to €100,000, the same €10,000 trip only adds about 10% to the cost of treatment.
+      </p>
+      <p>
+Even the passive hands people travel for tend to be highly customized. The team can match several shades of silicone to the person’s other hand, reproduce the texture of the skin, and recreate the different colors in an individual fingernail. With that much handwork, some of these cosmetic prostheses can cost nearly as much as a myoelectric hand.
+      </p>
+      <p>
+Given the cost of travel and accommodation required to bring a group of patients to Germany for an extended period of time, I wondered if the prosthetists ever traveled to the patients' country instead. This happens occasionally. For instance, on one project, Saudi Arabia’s Ministry of Defense had asked the team to come fit service members with sports prostheses. But for most referrals, one of the biggest advantages of working in Germany is having a network of specialists nearby who have treated patients together for years. The international program draws on Ottobock Care’s clinics in Berlin, Göttingen, and Duderstadt, along with partners at university hospitals. If a fitting raises a question for a surgeon, the prosthetist already knows who else they can call.
       </p>
       </div>
     </section>
