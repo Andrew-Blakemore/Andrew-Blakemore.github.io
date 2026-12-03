@@ -99,13 +99,25 @@ Even the passive hands people travel for tend to be highly customized. The team 
       <p>
 Given the cost of travel and accommodation required to bring a group of patients to Germany for an extended period of time, I wondered if the prosthetists ever traveled to the patients' country instead. This happens occasionally. For instance, on one project, Saudi Arabia’s Ministry of Defense had asked the team to come fit service members with sports prostheses. But for most referrals, one of the biggest advantages of working in Germany is having a network of specialists nearby who have treated patients together for years. The international program draws on Ottobock Care’s clinics in Berlin, Göttingen, and Duderstadt, along with partners at university hospitals. If a fitting raises a question for a surgeon, the prosthetist already knows who else they can call.
       </p>
+      <p>
+The team holds a weekly outpatient clinic that brings doctors, prosthetists, and therapists together. It reminded me of what I had seen at Amersham, where a prosthetist and a physiotherapist could watch the same person walk and each pick up on something different. Here, the therapists also specialize in either upper- or lower-limb prosthetics. Consider someone who can close a myoelectric hand around a cup but struggles to release it after setting it down. An upper-limb therapist can watch which muscles the person is trying to activate, while the prosthetist checks whether the electrodes are picking up the signal and whether the settings need adjusting. The patient gets to try the movement again with both people there to see what changed.
+      </p>
+      <p>
+Some fittings draw on a much longer history of collaboration. In a film the team shared with me, a clinician described working with a university hospital on an arm fitting that combined osseointegration with a nerve transfer. An implant anchored in the bone gives the prosthetic arm somewhere to attach without a conventional socket, while a surgeon redirects nerves that once controlled the missing limb to muscles that can still contract in a process called targeted muscle innervation. Electrodes can then pick up electrical activity in those muscles and use it to control the prosthetic hand. My contact and a physician from Austria had traveled to Chicago to learn from the group that pioneered the procedure.
+      </p>
       </div>
     </section>
     <section class="itinerary-story__section itinerary-story__section--opening">
       <div class="itinerary-story__opening-copy">
-      <h2>New Section</h2>
+      <h2>Challenges to International Patient Care</h2>
       <p>
-        ???
+        When I asked my contact about the biggest challenges in his role, he pointed to political and economic instability in several of the countries where he arranges care. Funding and administrative support vary widely, and poorly organized local agencies can make the work slow and inefficient. Shortly before we spoke, his team had traveled to North Africa and assessed hundreds of people who might benefit from a prosthesis. They were still arranging travel for those who could be treated in Germany. Even after doctors cleared a patient for treatment, the team needed local officials to authorize payment, help secure travel documents, and coordinate departures. In some countries, those partners needed guidance at nearly every step, leaving the clinic to manage much of the administrative work required to get patients to Germany.
+      </p>      
+      <p>
+Another challenge comes from the financial incentive some patients have to extend their stay. Some Saudi service members treated in Germany receive an estimated $200–$300 a day from their government for living expenses. The payments stop when they go home. An extra month in Germany means another $6,000–$9,000, and at $300 a day, the allowance adds up to roughly $100,000 over eleven months. Some patients try to extend their stays to keep collecting that money even after the clinical team considers their treatment complete.
+      </p>
+      <p>
+The challenge for the clinic is knowing when that’s happening. After three months of fittings and rehabilitation, a patient might say their socket still hurts or ask for another operation just as they’re due to go home. The team can check where the socket presses and assess whether surgery would help, but an exam can’t tell them exactly how much pain someone feels. Staff still have to tell the ministry whether more time in Germany is medically justified, even when they suspect the allowance is part of the reason the patient wants to stay. The clinic has little say in the policy that puts them in that position.
       </p>
       </div>
     </section>
