@@ -29,15 +29,13 @@ author_profile: false
       class="keegan-editorial-intro__project-link"
       href="https://www.keegantravelingfellowship.org/andrew-blakemore"
     ><em>Designed for Living</em></a>
-    documents how these devices impact everyday life
-    in diverse communities around the world.
+    documents how these devices shape everyday life in diverse communities around the world.
   </p>
   <p class="keegan-editorial-intro__beyond">
-    But this year is about more than a single project. Alongside my research,
-    I am documenting experiences that take me beyond the world of prosthetics—from
-    teaching and volunteering to working alongside people in entirely different
-    settings. These experiences offer another way to understand the places I
-    visit and the people who call them home.
+    Here I share a selection of the visits and conversations that have shaped my understanding of prosthetic care, most of them with prosthetics companies, clinics, and other organizations. For privacy reasons, I don’t publish my conversations with individual prosthetic users on this site. Instead, I’ll share anonymized takeaways and reflections from those encounters in my upcoming Substack.
+  </p>
+  <p class="keegan-editorial-intro__beyond">
+    Alongside my research, I am documenting experiences that take me beyond the world of prosthetics—from teaching and volunteering to working alongside people in entirely different settings. These experiences offer another way to understand the places I visit and the people who call them home.
   </p>
 </section>
 
