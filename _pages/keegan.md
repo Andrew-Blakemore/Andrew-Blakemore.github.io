@@ -35,7 +35,7 @@ author_profile: false
     Here I share a selection of the visits and conversations that have shaped my understanding of prosthetic care, most of them with prosthetic manufacturers, clinics, and other organizations. For privacy reasons, I don’t publish my conversations with individual prosthetic users on this site. Instead, I’ll share anonymized takeaways and reflections from those encounters in my upcoming Substack.
   </p>
   <p class="keegan-editorial-intro__beyond">
-    Alongside my research, I am documenting experiences that take me beyond the world of prosthetics—from teaching and volunteering to working alongside people in entirely different settings. These experiences offer another way to understand the places I visit and the people who call them home.
+    Alongside my research, I am documenting experiences that take me beyond the world of prosthetics—from teaching English to working on farms. These experiences offer another way to understand the places I visit and the people who call them home.
   </p>
 </section>
 
