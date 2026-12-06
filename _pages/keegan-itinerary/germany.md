@@ -46,7 +46,7 @@ header:
   <div class="itinerary-story__visit-content" data-itinerary-visit="ottobock">
     <section class="itinerary-story__section itinerary-story__section--opening">
       <div class="itinerary-story__opening-copy">
-      <h2>Subtitle 1</h2>
+      <h2>A Look Inside Ottobock Care</h2>
       <p>
         While I was in Berlin, I spoke with a prosthetist who helps lead Ottobock Care’s work with international patients. His background is in upper-limb prosthetics, and much of his work involves arranging care in Germany for patients from the Middle East. I had hoped to meet him at Bötzow, a former Berlin brewery that now houses an Ottobock clinic and a digital research lab. Unfortunately, the workshop was being renovated so visitors could see how digital tools are used to make prostheses, so we spoke remotely.
       </p>
