@@ -76,13 +76,13 @@ For someone with statutory coverage, getting a prosthesis usually begins with a 
       <div class="itinerary-story__opening-copy">
       <h2>Two Corridors at Ottobock Care</h2>
       <p>
-        My contact described the clinic in terms of two corridors. Patients receiving care locally turn right, while those who have traveled from abroad turn left, whether a ministry arranged their visit or they chose the clinic themselves.
+        Think of the clinic as two corridors: local patients take one path, while international patients—whether sent by a ministry or paying privately—take the other.
       </p>
       <p>
         Down the domestic corridor, patients arrive through Germany's insurance framework, seeking everything from basic orthopedic supports to advanced prosthetic fittings covered by their <em>Krankenkasse</em> or accident insurance. Because these patients live nearby, they can easily return to the clinic for routine socket adjustments, component repairs, and gradual rehabilitation over time.
       </p>
       <p>
-        The international corridor, by contrast, is built around bringing patients to Germany for intensive, concentrated episodes of care. Much of my contact’s work involves arranging contracts with foreign governments to bring groups of patients to Germany for prosthetic care. Most of the groups his team treats are injured service members. Often, the same blast that requires them to get an arm fitting also cost them partial sight or hearing. Shrapnel can also complicate a fitting long after the wound has healed. If a metal fragment remains just beneath the skin of the residual limb, pressure from the socket can make that spot painful, and the prosthetist may need to adjust the shape of the socket around it.
+        The international corridor, by contrast, is built around bringing patients to Germany for intensive, concentrated episodes of care. Much of my contact’s work involves arranging contracts with foreign governments to bring large groups of patients to Germany for prosthetic care. Most of the groups his team treats are injured service members. Often, the same blast that requires them to get an arm fitting also cost them partial sight or hearing. Shrapnel can also complicate a fitting long after the wound has healed. If a metal fragment remains just beneath the skin of the residual limb, pressure from the socket can make that spot painful, and the prosthetist may need to adjust the shape of the socket around it.
       </p>
       <p>
 Other government contracts cover care for civilians. Some patients also seek out the clinic privately, choosing to pay for care abroad because they want the best fitting and rehabilitation that money can buy. My contact described the clinic in terms of two corridors. Patients receiving care locally turn right, while those who have traveled from abroad turn left, whether a ministry arranged their visit or they chose the clinic themselves.
