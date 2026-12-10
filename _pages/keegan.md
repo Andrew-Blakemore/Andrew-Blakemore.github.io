@@ -139,7 +139,14 @@ author_profile: false
       lat: 52.52,
       lon: 13.405,
       summary: "September 8 – September 26, 2026",
-      experiences: [],
+      experiences: [
+        {
+          title: "Prosthetic Care Transcends Borders",
+          type: "project",
+          url: "{{ '/keegan-traveling-fellowship/germany/' | relative_url }}",
+          published: true
+        }
+      ],
       route: true
     },
     {
@@ -215,7 +222,24 @@ author_profile: false
       summary: "TBD – February 16, 2027",
       experiences: [],
       route: true
-    }
+    },
+    {
+      name: "Thailand",
+      country: "th",
+      leg: "asia",
+      lat: 13.7563,
+      lon: 100.5018,
+      summary: "March 21 – TBD, 2027",
+      experiences: [
+        {
+          title: "ISPO World Congress 2027",
+          type: "project",
+          url: "{{ '/keegan-traveling-fellowship/thailand/' | relative_url }}",
+          published: true
+        }
+      ],
+      route: true
+    },
   ];
 </script>
 
