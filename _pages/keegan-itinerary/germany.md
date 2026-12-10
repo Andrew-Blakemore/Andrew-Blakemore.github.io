@@ -112,7 +112,7 @@ Given the cost of travel and accommodation required to bring a group of patients
 The team holds a weekly outpatient clinic that brings doctors, prosthetists, and physical therapists together. It reminded me of what I had seen at Amersham, where a prosthetist and a physiotherapist could watch the same person walk and each pick up on something different. Here, the therapists also specialize in either upper- or lower-limb prosthetics. Consider someone who can close a myoelectric hand around a cup but struggles to release it after setting it down. An upper-limb therapist can watch which muscles the person is trying to activate, while the prosthetist checks whether the electrodes in the arm are picking up the signal and whether the settings need adjusting. The patient gets to try the movement again with both people there to see what changed.
       </p>
       <p>
-Some fittings draw on a much longer history of collaboration. In a film the team shared with me, a clinician described working with a university hospital on an arm fitting that combined osseointegration with a nerve transfer. An implant anchored in the bone gives the prosthetic arm somewhere to attach without a conventional socket, while a surgeon redirects nerves that once controlled the missing limb to muscles that can still contract in a process called targeted muscle innervation. Electrodes can then pick up electrical activity in those muscles and use it to control the prosthetic hand. My contact and a physician from Austria had traveled to Chicago to learn from the group that pioneered the procedure.
+In more complex cases, that collaboration extends directly into surgical planning. In a film the team shared with me, a clinician described working with a university hospital on an arm fitting that combined osseointegration with a nerve transfer. An implant anchored in the bone gives the prosthetic arm somewhere to attach without a conventional socket, while a surgeon redirects nerves that once controlled the missing limb to muscles that can still contract in a process called targeted muscle innervation. Electrodes can then pick up electrical activity in those muscles and use it to control the prosthetic hand. My contact and a physician from Austria had traveled to Chicago to learn from the group that pioneered the procedure.
       </p>
       </div>
     </section>
@@ -134,12 +134,12 @@ The challenge for the clinic is knowing when that’s happening. After three mon
   <div class="itinerary-story__visit-content" data-itinerary-visit="HI" hidden>
   <section class="itinerary-story__section itinerary-story__section--opening">
     <div class="itinerary-story__opening-copy">
-      <h2>Subtitle</h2>
+      <h2>Dignity through inclusion</h2>
       <p>
-        P1
+        TBD 1
       </p>
       <p>
-        P2
+        TBD 2
       </p>
     </div>
   </section>
@@ -150,9 +150,9 @@ The challenge for the clinic is knowing when that’s happening. After three mon
       <h2>What I’ll look for in future visits:</h2>
     </div>
     <ul>
-      <li>Question 1</li>
-      <li>Question 2</li>
-      <li>Question 3</li>
+      <li>For patients with upper-limb differences here, how does the demand for a realistic cosmetic appearance compare to mechanical function?</li>
+      <li>Once a patient leaves your clinic and returns to a distant region, how do you stay in touch when their socket stops fitting?</li>
+      <li>TBD</li>
     </ul>
   </aside>
     <footer class="itinerary-story__footer">
