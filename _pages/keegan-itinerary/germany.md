@@ -65,7 +65,10 @@ I had already encountered Ottobock Care through my visit to Dorset Orthopaedic i
 Health insurance is compulsory in Germany, and most residents belong to a statutory health insurance fund, or <em>Krankenkasse</em>. Employees and employers generally split the contributions, which are calculated as a percentage of earnings up to a certain ceiling. Many self-employed people and employees earning above a separate threshold can also choose private insurance.
       </p>
       <p>
-For someone with statutory coverage, getting a prosthesis usually begins with a doctor’s prescription. The patient can take that prescription to a <em>Sanitätshaus</em> that has a prosthetics workshop and a contract with their fund. There, a prosthetist can recommend a fitting suited to the person’s needs, and the fund reviews what is medically necessary. A small copayment generally applies to the prosthesis. Coverage usually extends to the adjustments and repairs needed to keep using it. If someone loses a limb in a workplace accident, statutory accident insurance can cover both the prosthesis and the rehabilitation that follows. Working with health systems in several countries had given my contact an appreciation for how much care a patient in Germany could access through these routes.
+For someone with statutory coverage, getting a prosthesis usually begins with a doctor’s prescription. The patient can take that prescription to a <em>Sanitätshaus</em> that has a prosthetics workshop and a contract with their fund. There, a prosthetist can recommend a fitting suited to the person’s needs, and the fund reviews what is medically necessary. A small copayment generally applies to the prosthesis. Coverage usually extends to the adjustments and repairs needed to keep using it. If someone loses a limb in a workplace accident, statutory accident insurance can cover both the prosthesis and the rehabilitation that follows.
+      </p>
+      <p>
+        Ottobock Care operates right within this local network, running clinics and <em>Sanitätshäuser</em> across Germany that hold contracts with these statutory funds. Working across multiple health systems had given my contact an appreciation for how much care a patient in Germany could access through these routes. Yet at his clinic in Berlin, that domestic pathway makes up only half the story.
       </p>
       </div>
     </section>
@@ -73,7 +76,13 @@ For someone with statutory coverage, getting a prosthesis usually begins with a 
       <div class="itinerary-story__opening-copy">
       <h2>Two Corridors at Ottobock Care</h2>
       <p>
-        Much of my contact’s work involves arranging contracts with foreign governments to bring groups of patients to Germany for prosthetic care. Most of the groups his team treats are injured service members. Often, the same blast that requires them to get an arm fitting also cost them partial sight or hearing. Shrapnel can also complicate a fitting long after the wound has healed. If a metal fragment remains just beneath the skin of the residual limb, pressure from the socket can make that spot painful, and the prosthetist may need to adjust the shape of the socket around it.
+        My contact described the clinic in terms of two corridors. Patients receiving care locally turn right, while those who have traveled from abroad turn left, whether a ministry arranged their visit or they chose the clinic themselves.
+      </p>
+      <p>
+        Down the domestic corridor, patients arrive through Germany's insurance framework, seeking everything from basic orthopedic supports to advanced prosthetic fittings covered by their <em>Krankenkasse</em> or accident insurance. Because these patients live nearby, they can easily return to the clinic for routine socket adjustments, component repairs, and gradual rehabilitation over time.
+      </p>
+      <p>
+        The international corridor, by contrast, is built around bringing patients to Germany for intensive, concentrated episodes of care. Much of my contact’s work involves arranging contracts with foreign governments to bring groups of patients to Germany for prosthetic care. Most of the groups his team treats are injured service members. Often, the same blast that requires them to get an arm fitting also cost them partial sight or hearing. Shrapnel can also complicate a fitting long after the wound has healed. If a metal fragment remains just beneath the skin of the residual limb, pressure from the socket can make that spot painful, and the prosthetist may need to adjust the shape of the socket around it.
       </p>
       <p>
 Other government contracts cover care for civilians. Some patients also seek out the clinic privately, choosing to pay for care abroad because they want the best fitting and rehabilitation that money can buy. My contact described the clinic in terms of two corridors. Patients receiving care locally turn right, while those who have traveled from abroad turn left, whether a ministry arranged their visit or they chose the clinic themselves.
