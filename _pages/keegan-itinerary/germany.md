@@ -187,7 +187,7 @@ The challenge for the clinic is knowing when that’s happening. After three mon
       <h2>What I’ll look for in future visits:</h2>
     </div>
     <ul>
-      <li>How do upper-limb prosthetic users balance lifelike appearance with mechanical function?</li>
+      <li>How do upper-limb prosthesis users balance lifelike appearance with mechanical function?</li>
       <li>How do users stay in touch with their clinic when their socket fit changes?</li>
       <li>TBD</li>
     </ul>
