@@ -466,7 +466,7 @@ body.keegan-page .page__inner-wrap {
   }
 }
 
-.keegan-editorial-intro > p {
+.keegan-editorial-intro > p:not(.keegan-editorial-intro__eyebrow) {
   max-width: 760px;
   margin: 0 auto 0.8rem;
   color: #63717a;
@@ -483,7 +483,7 @@ body.keegan-page .page__inner-wrap {
 }
 
 .keegan-editorial-intro__project-link {
-  color: inherit;
+  color: #4d829d;
   text-decoration-color: rgba(77, 130, 157, 0.5);
   text-underline-offset: 0.14em;
 }
