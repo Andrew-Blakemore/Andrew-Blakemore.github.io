@@ -61,6 +61,16 @@ I had already encountered Ottobock Care through my visit to Dorset Orthopaedic i
       <p>
         <em>Sanitätshäuser</em> are medical supply shops where someone might go for a knee brace, compression stockings, or equipment that makes bathing or using the bathroom easier. Many also have an orthopedic workshop behind the storefront where a technician can fabricate prostheses. A person picking up a brace might walk through the same door as someone coming in to have a microprocessor knee fitted.
       </p>
+    <figure class="itinerary-story__body-copy">
+      <img src="/assets/img/keegan/germany/sanitätshaus.webp"
+        alt="Storefront of a German Sanitätshaus displaying signage for Orthopädietechnik and Rehabilitationstechnik." width="2560" height="1596"
+        loading="lazy" decoding="async"
+        style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+      <figcaption>A typical German <em>Sanitätshaus</em> storefront, combining everyday medical and rehabilitation supplies with an orthopedic workshop (<em>Orthopädietechnik</em>) for custom prostheses.
+        <span class="itinerary-story__source">Photo: <a href="[SOURCE_URL]" target="_blank" rel="noopener noreferrer">[Author / Wikimedia Commons]</a>.</span>
+      </figcaption>
+    </figure> 
+      <br>
       <p>
 Health insurance is compulsory in Germany, and most residents belong to a statutory health insurance fund, or <em>Krankenkasse</em>. Employees and employers generally split the contributions, which are calculated as a percentage of earnings up to a certain ceiling. Many self-employed people and employees earning above a separate threshold can also choose private insurance.
       </p>
@@ -104,12 +114,34 @@ Once a patient is cleared to travel, each international visitor has a case manag
       <p>
 By my contact’s estimate, only about one in ten patients at the clinic travels from abroad, yet international and domestic patient care bring in roughly the same revenue. The international team fits a much higher proportion of advanced prostheses than you would see at a clinic serving mainly local patients. He estimated that more than 90% of the international team’s upper-limb fittings were myoelectric. By comparison, large clinical surveys of upper-limb prosthesis users typically find that fewer than one in five rely on a myoelectric device, with most using simpler body-powered or passive prostheses instead.
       </p>
+    <figure class="itinerary-story__body-copy">
+      <video autoplay loop muted playsinline
+        aria-label="360-degree view of an Ottobock bebionic multi-articulating myoelectric prosthetic hand."
+        style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+        <source src="/assets/video/keegan/germany/ottobock-bebionic-hand.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+      <figcaption>An Ottobock bebionic multi-articulating myoelectric hand, which uses surface electrodes to translate muscle signals into multiple grip patterns.
+        <span class="itinerary-story__source">Video: <a href="https://ottobock.com" target="_blank" rel="noopener noreferrer">Ottobock</a>.</span>
+      </figcaption>
+    </figure>
+      <br>
       <p>
 When you take a step back and think about it, this actually makes a lot of sense. If a patient or ministry expects to spend €10,000 on travel and accommodation alone, how easy is it to justify the trip for a €1,800 passive hand that could be fitted closer to home? The calculation looks very different for someone coming for several prostheses, or for a custom arm followed by weeks of training with a therapist who specializes in teaching people to use it. If that course of care comes to €100,000, the same €10,000 trip only adds about 10% to the cost of treatment.
       </p>
       <p>
 Even the passive hands people travel for tend to be highly customized. The team can match several shades of silicone to the person’s other hand, reproduce the texture of the skin, and recreate the different colors in an individual fingernail. With that much handwork, some of the cosmetic prostheses can cost nearly as much as a myoelectric hand.
       </p>
+            <figure class="itinerary-story__body-copy">
+      <img src="/assets/img/keegan/germany/custom-silicone-hand.webp"
+        alt="A lifelike custom silicone prosthetic hand matched to skin tone, skin texture, and fingernail details." width="600" height="600"
+        loading="lazy" decoding="async"
+        style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+      <figcaption>A custom silicone cosmetic hand. Replicating natural skin tones, surface texture, and fingernail coloration requires extensive handwork, making bespoke passive devices comparable in cost to myoelectric hands.
+        <span class="itinerary-story__source">Photo: <a href="[SOURCE_URL]" target="_blank" rel="noopener noreferrer">[Ottobock / Manufacturer Source]</a>.</span>
+      </figcaption>
+    </figure>
+      <br>
       <p>
 Given the cost of travel and accommodation required to bring a group of patients to Germany for an extended period of time, I wondered if the prosthetists ever traveled to the patients' country instead. This happens occasionally. For instance, on one project, Saudi Arabia’s Ministry of Defense had asked the team to come fit service members with sports prostheses. But for most referrals, one of the biggest advantages of bringing patients to Germany is having a vast network of experienced specialists nearby. The international program draws on Ottobock Care’s clinics in Berlin, Göttingen, and Duderstadt, along with partners at university hospitals. If a fitting raises a question for a surgeon, the prosthetist already knows who else they can call.
       </p>
