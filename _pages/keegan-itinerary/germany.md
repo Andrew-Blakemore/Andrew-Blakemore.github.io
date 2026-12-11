@@ -114,10 +114,10 @@ Once a patient is cleared to travel, each international visitor has a case manag
       <p>
 By my contact’s estimate, only about one in ten patients at the clinic travels from abroad, yet international and domestic patient care bring in roughly the same revenue. The international team fits a much higher proportion of advanced prostheses than you would see at a clinic serving mainly local patients. He estimated that more than 90% of the international team’s upper-limb fittings were myoelectric. By comparison, large clinical surveys of upper-limb prosthesis users typically find that fewer than one in five rely on a myoelectric device, with most using simpler body-powered or passive prostheses instead.
       </p>
-    <figure class="itinerary-story__body-copy">
-      <video autoplay loop muted playsinline preload="auto" width="400" height="400"
+        <figure class="itinerary-story__body-copy">
+      <video autoplay loop muted playsinline
         aria-label="360-degree view of an Ottobock bebionic multi-articulating myoelectric prosthetic hand."
-        style="display: block !important; width: 100% !important; height: auto !important; max-height: none !important; opacity: 1 !important; visibility: visible !important;">
+        style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
         <source src="/assets/videos/keegan/ottobock-bebionic-hand.mp4" type="video/mp4">
         Your browser does not support the video tag.
       </video>
@@ -137,7 +137,7 @@ Even the passive hands people travel for tend to be highly customized. The team 
         alt="A lifelike custom silicone prosthetic hand matched to skin tone, skin texture, and fingernail details." width="600" height="600"
         loading="lazy" decoding="async"
         style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-      <figcaption>A custom silicone cosmetic hand. Replicating natural skin tones, surface texture, and fingernail coloration requires ex exceptional craftsmanship, making these passive devices comparable in cost to myoelectric hands.
+      <figcaption>A custom silicone cosmetic hand. Replicating natural skin tones, surface texture, and fingernail coloration requires exceptional craftsmanship, making these passive devices comparable in cost to myoelectric hands.
         <span class="itinerary-story__source">Photo: <a href="[SOURCE_URL]" target="_blank" rel="noopener noreferrer">[Ottobock / Manufacturer Source]</a>.</span>
       </figcaption>
     </figure>
