@@ -115,9 +115,9 @@ Once a patient is cleared to travel, each international visitor has a case manag
 By my contact’s estimate, only about one in ten patients at the clinic travels from abroad, yet international and domestic patient care bring in roughly the same revenue. The international team fits a much higher proportion of advanced prostheses than you would see at a clinic serving mainly local patients. He estimated that more than 90% of the international team’s upper-limb fittings were myoelectric. By comparison, large clinical surveys of upper-limb prosthesis users typically find that fewer than one in five rely on a myoelectric device, with most using simpler body-powered or passive prostheses instead.
       </p>
     <figure class="itinerary-story__body-copy">
-      <video autoplay loop muted playsinline
+      <video autoplay loop muted playsinline preload="auto" width="400" height="400"
         aria-label="360-degree view of an Ottobock bebionic multi-articulating myoelectric prosthetic hand."
-        style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+        style="display: block !important; width: 100% !important; height: auto !important; max-height: none !important; opacity: 1 !important; visibility: visible !important;">
         <source src="/assets/video/keegan/ottobock-bebionic-hand.mp4" type="video/mp4">
         Your browser does not support the video tag.
       </video>
@@ -132,12 +132,12 @@ When you take a step back and think about it, this actually makes a lot of sense
       <p>
 Even the passive hands people travel for tend to be highly customized. The team can match several shades of silicone to the person’s other hand, reproduce the texture of the skin, and recreate the different colors in an individual fingernail. With that much handwork, some of the cosmetic prostheses can cost nearly as much as a myoelectric hand.
       </p>
-            <figure class="itinerary-story__body-copy">
+      <figure class="itinerary-story__body-copy">
       <img src="/assets/img/keegan/germany/custom-silicone-hand.webp"
         alt="A lifelike custom silicone prosthetic hand matched to skin tone, skin texture, and fingernail details." width="600" height="600"
         loading="lazy" decoding="async"
         style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-      <figcaption>A custom silicone cosmetic hand. Replicating natural skin tones, surface texture, and fingernail coloration requires extensive handwork, making bespoke passive devices comparable in cost to myoelectric hands.
+      <figcaption>A custom silicone cosmetic hand. Replicating natural skin tones, surface texture, and fingernail coloration requires ex exceptional craftsmanship, making these passive devices comparable in cost to myoelectric hands.
         <span class="itinerary-story__source">Photo: <a href="[SOURCE_URL]" target="_blank" rel="noopener noreferrer">[Ottobock / Manufacturer Source]</a>.</span>
       </figcaption>
     </figure>
@@ -187,8 +187,8 @@ The challenge for the clinic is knowing when that’s happening. After three mon
       <h2>What I’ll look for in future visits:</h2>
     </div>
     <ul>
-      <li>For patients with upper-limb differences here, how does the demand for a realistic cosmetic appearance compare to mechanical function?</li>
-      <li>Once a patient leaves your clinic and returns to a distant region, how do you stay in touch when their socket stops fitting?</li>
+      <li>How do upper-limb prosthetic users balance lifelike appearance with mechanical function?</li>
+      <li>How do users stay in touch with their clinic when their socket fit changes?</li>
       <li>TBD</li>
     </ul>
   </aside>
