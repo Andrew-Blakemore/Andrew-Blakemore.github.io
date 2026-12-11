@@ -96,6 +96,11 @@ Once a patient is cleared to travel, each international visitor has a case manag
       <p>        
         Once patients arrive, the clinic’s day-to-day environment is also built to accommodate them. Across the team, staff speak more than ten languages. The clinic even has a prayer room, with a carpet and an arrow on the floor marking the direction of Mecca.
       </p>
+      </div>
+    </section>
+    <section class="itinerary-story__section itinerary-story__section--opening">
+      <div class="itinerary-story__opening-copy">
+      <h2>The Economics of Traveling for Care</h2>
       <p>
 By my contact’s estimate, only about one in ten patients at the clinic travels from abroad, yet international and domestic patient care bring in roughly the same revenue. The international team fits a much higher proportion of advanced prostheses than you would see at a clinic serving mainly local patients. He estimated that more than 90% of the international team’s upper-limb fittings were myoelectric. By comparison, large clinical surveys of upper-limb prosthesis users typically find that fewer than one in five rely on a myoelectric device, with most using simpler body-powered or passive prostheses instead.
       </p>
