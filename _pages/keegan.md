@@ -194,11 +194,11 @@ author_profile: false
       route: true
     },
     {
-      name: "Egypt",
-      country: "eg",
+      name: "Tunisia",
+      country: "tn",
       leg: "africa",
-      lat: 30.0445,
-      lon: 31.2357,
+      lat: 36.8190,
+      lon: 10.1658,
       summary: "TBD",
       experiences: [],
       route: true
