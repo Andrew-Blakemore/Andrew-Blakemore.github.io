@@ -118,7 +118,7 @@ By my contact’s estimate, only about one in ten patients at the clinic travels
       <video autoplay loop muted playsinline preload="auto" width="400" height="400"
         aria-label="360-degree view of an Ottobock bebionic multi-articulating myoelectric prosthetic hand."
         style="display: block !important; width: 100% !important; height: auto !important; max-height: none !important; opacity: 1 !important; visibility: visible !important;">
-        <source src="/assets/video/keegan/ottobock-bebionic-hand.mp4" type="video/mp4">
+        <source src="/assets/videos/keegan/ottobock-bebionic-hand.mp4" type="video/mp4">
         Your browser does not support the video tag.
       </video>
       <figcaption>An Ottobock bebionic multi-articulating myoelectric hand, which uses surface electrodes to translate muscle signals into multiple grip patterns.
