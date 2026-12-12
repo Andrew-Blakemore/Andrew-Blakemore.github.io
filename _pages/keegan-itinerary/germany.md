@@ -225,7 +225,7 @@ The challenge for the clinic is knowing when that’s happening. After three mon
     <ul>
       <li>How do upper-limb prosthesis users balance lifelike appearance with mechanical function?</li>
       <li>How do users stay in touch with their clinic when their socket fit changes?</li>
-      <li>How do local clinics sustain material supplies and clinical follow-up once international aid projects conclude?</li>
+      <li>How do local clinics sustain material supply lines and follow-up care once international aid projects conclude?</li>
     </ul>
   </aside>
     <footer class="itinerary-story__footer">
