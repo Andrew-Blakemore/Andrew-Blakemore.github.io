@@ -35,7 +35,7 @@ header:
       <section class="itinerary-story__visit-profile" id="HI-meeting" data-itinerary-visit="HI" hidden>
         <dl class="itinerary-story__facts">
           <div><dt>Organization</dt><dd>Humanity & Inclusion</dd></div>
-          <div><dt>City</dt><dd>Berlin (virtual conversation)</dd></div>
+          <div><dt>City</dt><dd>Munich (virtual conversation)</dd></div>
           <div><dt>Scope</dt><dd>Global rehabilitation & emergency response</dd></div>
           <div><dt>Date called</dt><dd>October 14, 2026</dd></div>
         </dl>
@@ -178,6 +178,15 @@ The challenge for the clinic is knowing when that’s happening. After three mon
       <p>
         She sits on a global technical team of twelve specialists, each covering different countries and bringing distinct clinical or engineering backgrounds, from prosthetics and orthotics to physical therapy and 3D-printing technology. Across its global programs, the organization approaches limb loss from multiple angles. It runs campaigns like #ProstheticsForLife to provide pediatric prostheses and rehabilitation across dozens of countries and refurbishes donated components through the Liimba project. It also pairs physical rehabilitation with mine-action risk education and broader disability inclusion initiatives.
       </p>
+    <figure class="itinerary-story__body-copy">
+      <img src="/assets/img/keegan/germany/hi-liimba-prosthetic-refurbishment-workshop.webp"
+        alt="A technician working at a bench surrounded by tools and disassembled prosthetic components being refurbished for reuse." width="1200" height="800"
+        loading="lazy" decoding="async"
+        style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+      <figcaption>Components being disassembled and reconditioned through Humanity &amp; Inclusion’s Liimba project, which recovers functional parts from donated prostheses to help address supply shortages in low-resource settings.
+        <span class="itinerary-story__source">Photo: <a href="https://hi.org" target="_blank" rel="noopener noreferrer">Humanity &amp; Inclusion</a>.</span>
+      </figcaption>
+    </figure>
       </div>
     </section>
     <section class="itinerary-story__section itinerary-story__section--opening">
@@ -197,6 +206,16 @@ The challenge for the clinic is knowing when that’s happening. After three mon
       <p>
         While emergencies demand immediate intervention, my contact emphasized that crisis response can also open a door to longer-term reform. Once teams are on the ground, they can work with local educators and health authorities to strengthen clinical standards, such as supporting bachelor’s degree programs in prosthetics and orthotics in countries like Iraq and Afghanistan, or piloting digital scanning and 3D-printed sockets in places like Togo to reach patients far from major cities.
       </p>
+    <figure class="itinerary-story__body-copy">
+      <img src="/assets/img/keegan/germany/hi-togo-3d-printed-socket-fitting.webp"
+        alt="A clinician fitting a custom 3D-printed prosthetic socket onto a patient’s residual limb during a clinical trial in Togo." width="1200" height="800"
+        loading="lazy" decoding="async"
+        style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+      <figcaption>A clinician fits a custom 3D-printed prosthetic socket fabricated from a handheld digital scan during Humanity &amp; Inclusion’s clinical trials in Togo, an approach aimed at reaching patients far from major rehabilitation centers.
+        <span class="itinerary-story__source">Photo: <a href="https://hi-canada.org" target="_blank" rel="noopener noreferrer">J. Canicave / Humanity &amp; Inclusion</a>.</span>
+      </figcaption>
+    </figure>
+    <br>
       <p>
         Nevertheless, the transition from emergency aid to lasting care is fragile. In crisis zones where homes are leveled and streets are filled with debris, well-intentioned aid does not always translate into effective treatment. She recalled a shipping container of donated prosthetics arriving in Gaza without a transparent distribution plan, resulting in components being distributed with little oversight or clinical follow-up to ensure they actually fit the people who received them. In recent years, Humanity & Inclusion has shifted more of its focus toward long-term sustainability by working directly with ministries of health to embed rehabilitation into national healthcare systems as a continuous service rather than a one-off charity project.
       </p>
@@ -208,6 +227,16 @@ The challenge for the clinic is knowing when that’s happening. After three mon
       <p>
         Turning rehabilitation into a permanent, locally funded service runs into steep structural and social hurdles. In many of the countries where my contact has worked, rehabilitation is still viewed by policymakers as an expensive luxury rather than an essential part of healthcare. When national budgets are tight, urgent conditions like cancer or heart disease naturally take priority. Even when rehabilitation is included in government planning, it often falls under the ministry of social welfare rather than the ministry of health, leaving very little funding for basic mobility aids like crutches or raw fabrication materials. What little funding exists can be tied up in opaque budget allocations, leaving clinics uncertain about whether money for basic supplies will ever reach them.
       </p>
+    <figure class="itinerary-story__body-copy">
+      <img src="/assets/img/keegan/germany/icrc-herat-prosthetic-workshop.webp"
+        alt="Technicians fabricating custom lower-limb prostheses at workbenches inside an orthopedic rehabilitation workshop in Herat, Afghanistan." width="1200" height="800"
+        loading="lazy" decoding="async"
+        style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+      <figcaption>Technicians fabricate lower-limb prostheses in a humanitarian rehabilitation workshop in Herat, Afghanistan. Sustaining raw fabrication materials and trained clinical staff remains a central challenge once emergency programs transition to local oversight.
+        <span class="itinerary-story__source">Photo: <a href="https://icrc.org" target="_blank" rel="noopener noreferrer">Mohammad Masoud Samimi / ICRC</a>.</span>
+      </figcaption>
+    </figure>
+    <br>
       <p>
         Those gaps are compounded by a severe shortage of trained clinicians. On projects providing physical therapy for malnourished children, for example, my contact noted that qualified physical therapists were often scarce, and existing staff sometimes lacked specialized training. At the same time, international NGOs have inadvertently created a dependency loop: because local governments cannot afford to fund programs themselves, external organizations routinely finance every piece of a project, setting an expectation that outside donors will always foot the bill.
       </p>
