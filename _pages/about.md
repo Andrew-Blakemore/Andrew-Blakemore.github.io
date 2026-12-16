@@ -91,7 +91,7 @@ author_profile: false
           <p class="about-timeline-item__location">Nashville, Tennessee</p>
           <ul>
             <li>Tested, troubleshot, calibrated, and refurbished donated clinical equipment.</li>
-            <li>Prepared medical devices for more than 40 humanitarian-aid shipments supporting healthcare systems around the world.</li>
+            <li>Prepared medical devices for more than 50 humanitarian-aid shipments supporting healthcare systems around the world.</li>
           </ul>
         </div>
       </article>
