@@ -189,7 +189,7 @@ author_profile: false
       leg: "africa",
       lat: 33.5731,
       lon: -7.5898,
-      summary: "October 25 – TBD, 2026",
+      summary: "October 25 – December 8, 2026",
       experiences: [],
       route: true
     },
@@ -199,7 +199,7 @@ author_profile: false
       leg: "africa",
       lat: 36.8190,
       lon: 10.1658,
-      summary: "TBD",
+      summary: "December 8 – December 31, 2026",
       experiences: [],
       route: true
     },
@@ -209,7 +209,7 @@ author_profile: false
       leg: "africa",
       lat: -1.9441,
       lon: 30.0619,
-      summary: "TBD",
+      summary: "January 1 – TBD, 2027",
       experiences: [],
       route: true
     },
