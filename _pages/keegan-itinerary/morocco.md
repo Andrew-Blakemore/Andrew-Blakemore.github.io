@@ -1,0 +1,173 @@
+---
+title: "Morocco"
+permalink: /keegan-traveling-fellowship/morocco/
+layout: itinerary
+classes: wide custom-page
+author_profile: false
+header:
+  image: /assets/img/keegan/morocco/casablanca-hero.webp
+---
+
+<div class="itinerary-story itinerary-story--field-report" data-itinerary-visit-switcher>
+  <header class="itinerary-story__intro">
+    <p class="itinerary-story__kicker">Morocco &middot; Access &amp; Craft</p>
+    <h2>Navigating Cost and Care in Casablanca</h2>
+    <p class="itinerary-story__dek">In Casablanca, I visited HT Ortho, a private custom orthopedic and prosthetic workshop serving patients from across Morocco. Our conversation explored how a small clinical team balances technical craftsmanship against the daily financial realities of out-of-pocket healthcare.</p>
+    <aside class="itinerary-story__note" aria-label="Field note">
+      <p class="itinerary-story__note-label"><strong>Field Note</strong></p>
+      <p class="itinerary-story__note-text"><em>This account reflects my own observations and interpretations as an independent observer. It does not represent the views, opinions, or positions of HT Ortho or its employees. Any statements or perspectives attributed to individuals I spoke with are presented as I understood them from our conversations and should not be interpreted as official statements on behalf of the clinic. Names of the people I met have been omitted. This account has not been reviewed or endorsed by HT Ortho.</em></p>
+    </aside>
+    <nav class="itinerary-story__index itinerary-story__visit-index" aria-label="Morocco experiences" data-itinerary-visit-nav>
+      <a class="is-active" href="#ht-ortho">HT Ortho</a>
+    </nav>
+    <div class="itinerary-story__visit-profiles" data-itinerary-visit-group>
+      <section class="itinerary-story__visit-profile" id="ht-ortho" data-itinerary-visit="ht-ortho">
+        <dl class="itinerary-story__facts">
+          <div><dt>Organization</dt><dd>HT Ortho (Centre d'Appareillage Orthopédique sur Mesure)</dd></div>
+          <div><dt>City</dt><dd>Casablanca</dd></div>
+          <div><dt>Scope</dt><dd>Custom prosthetics &amp; orthotics</dd></div>
+          <div><dt>Visit Type</dt><dd>In-person clinic visit</dd></div>
+        </dl>
+      </section>
+    </div>
+  </header>
+
+  <div class="itinerary-story__visit-content" data-itinerary-visit="ht-ortho">
+    <section class="itinerary-story__section itinerary-story__section--opening">
+      <div class="itinerary-story__opening-copy">
+        <h2>Prosthetic Care in Morocco</h2>
+        <p>
+          Prosthetic care in Morocco operates across a fragmented network of public hospital departments, non-governmental rehabilitation centers, and independent private workshops. While the country has expanded its Mandatory Health Insurance system (<em>Assurance Maladie Obligatoire</em>, or AMO, managed primarily through CNSS for the private sector and CNOPS for public employees), out-of-pocket expenses remain the defining reality of healthcare financing. For external prosthetics, public insurance requires prior approval and reimburses based on fixed national reference tariffs rather than actual retail costs. Because these tariffs often fall well short of the price of modern imported components, private clinics must constantly balance clinical standards against what patients can realistically afford.
+        </p>
+        <figure class="itinerary-story__body-copy">
+          <img src="/assets/img/keegan/morocco/ht-ortho-storefront.webp"
+            alt="Exterior storefront of HT Ortho in Casablanca’s Quartier des Hôpitaux."
+            loading="lazy" decoding="async"
+            style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+          <figcaption>Exterior of HT Ortho (<em>Centre d'Appareillage Orthopédique sur Mesure</em>) in Casablanca’s Quartier des Hôpitaux.</figcaption>
+        </figure>
+        <br>
+        <p>
+          Located in Casablanca’s Quartier des Hôpitaux, <strong>HT Ortho</strong> operates as a private, custom orthopedic and prosthetic workshop serving patients from across Morocco. Despite a compact clinical team consisting of a single certified prosthetist and three technicians, the facility manages a growing caseload of roughly 250 to 300 patients per year. Lower-limb fittings make up the vast majority of their work, with upper-limb cases accounting for only two to three patients per month.
+        </p>
+      </div>
+    </section>
+
+    <section class="itinerary-story__section itinerary-story__section--opening">
+      <div class="itinerary-story__opening-copy">
+        <h2>In-House Fabrication and Component Choices</h2>
+        <p>
+          From a technical standpoint, the clinic has no trouble fabricating and fitting devices from start to finish—handling everything from initial plaster casting and vacuum forming to socket lamination and cosmetic shaping in-house. Instead, the primary bottleneck to care is almost entirely financial. Out of the hundreds of patients seen annually at HT Ortho, only around twenty carry health insurance. For the rest, paying out of pocket dictates every clinical decision.
+        </p>
+        <figure class="itinerary-story__body-copy">
+          <img src="/assets/img/keegan/morocco/ht-ortho-workbench-shaping.webp"
+            alt="Technician shaping a foam cosmetic cover over a lower-limb prosthesis at the HT Ortho workbench."
+            loading="lazy" decoding="async"
+            style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+          <figcaption>A technician shapes a continuous foam cosmetic cover over a lower-limb assembly at the HT Ortho workbench.</figcaption>
+        </figure>
+        <br>
+        <figure class="itinerary-story__body-copy">
+          <img src="/assets/img/keegan/morocco/ht-ortho-vacuum-forming-station.webp"
+            alt="Plaster molds and vacuum-forming station inside the HT Ortho workshop."
+            loading="lazy" decoding="async"
+            style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+          <figcaption>The workshop’s plaster and vacuum-forming station, where thermoplastic check sockets and liners are molded directly over positive casts.</figcaption>
+        </figure>
+        <br>
+        <p>
+          Component selection across the clinic reflects this economic constraint:
+        </p>
+        <ul>
+          <li><strong>Lower-limb knees:</strong> Pneumatic and basic mechanical locking knees—such as the polycentric four-bar linkage knees and manual lock units seen in the workshop—are the standard workhorses, alongside occasional hydraulic units. Microprocessor-controlled knees are rarely fitted due to their prohibitive cost.</li>
+          <li><strong>Interface and suspension:</strong> While silicone and gel liners (such as ALPS liners) are available, their high cost and limited lifespan make them impractical for many self-pay patients. Instead, the clinic relies heavily on traditional prosthetic socks and thermoformed closed-cell foam inserts. Technicians start with pre-fabricated foam cones, heat them, and thermoform them directly over the patient's plaster mold to create a durable, custom-molded cushion—or "soft socket"—that sits inside a laminated outer shell.</li>
+          <li><strong>Cosmetic finishing:</strong> For transfemoral and transtibial prostheses, technicians also shape continuous foam covers over the pylon and knee mechanism, giving the limb a natural anatomical contour without adding heavy mechanical complexity.</li>
+        </ul>
+        <figure class="itinerary-story__body-copy">
+          <img src="/assets/img/keegan/morocco/polycentric-knee-laminated-socket.webp"
+            alt="Four-bar polycentric mechanical knee paired with a patterned laminated socket."
+            loading="lazy" decoding="async"
+            style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+          <figcaption>A four-bar polycentric mechanical knee paired with a custom graphic laminated socket.</figcaption>
+        </figure>
+        <br>
+        <figure class="itinerary-story__body-copy">
+          <img src="/assets/img/keegan/morocco/patient-lower-limb-fitting.webp"
+            alt="Patient standing during a lower-limb prosthetic fitting at HT Ortho."
+            loading="lazy" decoding="async"
+            style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+          <figcaption>A lower-limb fitting underway at the clinic, pairing a mechanical knee unit with a custom-molded socket.</figcaption>
+        </figure>
+        <br>
+        <figure class="itinerary-story__body-copy">
+          <img src="/assets/img/keegan/morocco/foam-cone-blank.webp"
+            alt="Pre-formed closed-cell foam cone prior to thermoforming."
+            loading="lazy" decoding="async"
+            style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+          <figcaption>A pre-formed closed-cell foam cone before heating and shaping.</figcaption>
+        </figure>
+        <br>
+        <figure class="itinerary-story__body-copy">
+          <img src="/assets/img/keegan/morocco/foam-insert-laminated-socket.webp"
+            alt="Thermoformed soft foam insert nested inside a carbon-laminated outer socket."
+            loading="lazy" decoding="async"
+            style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+          <figcaption>Once thermoformed to the anatomy of the residual limb, the foam insert nests inside a rigid laminated outer socket as a durable, cost-effective alternative to silicone liners.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="itinerary-story__section itinerary-story__section--opening">
+      <div class="itinerary-story__opening-copy">
+        <h2>Pricing Flexibility and Looking Ahead</h2>
+        <p>
+          Because so few patients can afford standard commercial rates, HT Ortho frequently adjusts its pricing model on a case-by-case basis. To ensure patients do not leave without mobility, the clinic occasionally provides limbs at heavily discounted rates, sometimes charging only enough to cover raw material costs while waiving labor fees altogether.
+        </p>
+        <figure class="itinerary-story__body-copy">
+          <img src="/assets/img/keegan/morocco/silicone-passive-hand.webp"
+            alt="Custom silicone passive hand prosthesis fabricated at HT Ortho."
+            loading="lazy" decoding="async"
+            style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+          <figcaption>A custom silicone passive hand prosthesis fabricated at the workshop.</figcaption>
+        </figure>
+        <br>
+        <figure class="itinerary-story__body-copy">
+          <img src="/assets/img/keegan/morocco/partial-finger-prosthesis.webp"
+            alt="Custom silicone partial-finger and hand restoration."
+            loading="lazy" decoding="async"
+            style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+          <figcaption>A partial-digit restoration—an area where custom geometry and additive manufacturing show strong future potential.</figcaption>
+        </figure>
+        <br>
+        <p>
+          Looking toward the future of the field in Morocco, additive manufacturing stands out as a promising frontier, though with practical caveats. While 3D printing is gaining traction globally, adopting it for primary load-bearing sockets in local clinics remains a long-term prospect rather than an immediate solution, given equipment costs, material durability requirements, and workflow efficiency. However, 3D printing holds much more immediate potential for smaller, intricate, and lower-load components—particularly partial-digit and upper-limb prosthetic parts, where customized geometry can offer functional and aesthetic benefits without requiring heavy structural reinforcement.
+        </p>
+      </div>
+    </section>
+  </div>
+
+  <aside class="itinerary-story__next" id="future-visits">
+    <div>
+      <p class="itinerary-story__eyebrow">Questions carried forward</p>
+      <h2>What I’ll look for in future visits:</h2>
+    </div>
+    <ul>
+      <li>How do clinics in other countries balance recurring liner replacement costs against durable, low-maintenance socket interfaces?</li>
+      <li>Where does 3D printing make the clearest clinical and financial sense for smaller workshops?</li>
+      <li>How do national insurance reimbursement tariffs shape component selection across different health systems?</li>
+    </ul>
+  </aside>
+
+  <footer class="itinerary-story__footer">
+    <div>
+      <p class="itinerary-story__eyebrow">An open file</p>
+      <h2>Continuing the journey</h2>
+      <p>
+        From Casablanca, I’m continuing on to explore how prosthetic care is delivered in the next stop of the fellowship.
+      </p>
+    </div>
+    <a class="itinerary-story__button" href="/keegan-traveling-fellowship/">
+      Return to the journey <i class="fas fa-arrow-right" aria-hidden="true"></i>
+    </a>
+  </footer>
+</div>
