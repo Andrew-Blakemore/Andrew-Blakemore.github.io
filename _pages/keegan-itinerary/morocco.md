@@ -11,8 +11,15 @@ header:
 <div class="itinerary-story itinerary-story--field-report" data-itinerary-visit-switcher>
   <header class="itinerary-story__intro">
     <p class="itinerary-story__kicker">Morocco &middot; Access &amp; Craft</p>
-    <h2>Navigating Cost and Care in Casablanca</h2>
-    <p class="itinerary-story__dek">In Casablanca, I visited HT Ortho, a private custom orthopedic and prosthetic workshop serving patients from across Morocco. Our conversation explored how a small clinical team balances technical craftsmanship against the daily financial realities of out-of-pocket healthcare.</p>
+    <h2>Clinic and Classroom in Casablanca</h2>
+    <p class="itinerary-story__dek">Morocco was my first stop in Africa and one of two Arabic-speaking countries on my fellowship. It sits as a bridge between donor-dependent, trauma-focused systems in lower-income sub-Saharan Africa and high-income European healthcare models, showing how a rapidly urbanizing system adapts to diabetes and vascular disease while expanding national insurance alongside a growing O&P training pipeline.
+    </p>
+    <p class="itinerary-story__dek">
+Outside of Datça, Turkey, it was also my sharpest brush with a language barrier. Getting around without speaking Arabic or French took quite a bit of effort at first and made every clinical conversation more deliberate.
+    </p>
+    <p class="itinerary-story__dek">
+Using Casablanca as my home base, I spent over a month tutoring students and young adults at an English academy and traveled to Rabat, Marrakech, Tangier, Chefchaouen, and Imlil, I had some especially eye-opening conversations with prosthetic users in the High Atlas Mountains. Below, I look closely at a private custom orthopedic and prosthetic workshop in Casablanca, alongside the English academy where I volunteered.
+    </p>
     <aside class="itinerary-story__note" aria-label="Field note">
       <p class="itinerary-story__note-label"><strong>Field Note</strong></p>
       <p class="itinerary-story__note-text"><em>This account reflects my own observations and interpretations as an independent observer. It does not represent the views, opinions, or positions of HT Ortho or its employees. Any statements or perspectives attributed to individuals I spoke with are presented as I understood them from our conversations and should not be interpreted as official statements on behalf of the clinic. Names of the people I met have been omitted. This account has not been reviewed or endorsed by HT Ortho.</em></p>
