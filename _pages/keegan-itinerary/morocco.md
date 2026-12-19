@@ -10,7 +10,7 @@ header:
 
 <div class="itinerary-story itinerary-story--field-report" data-itinerary-visit-switcher>
   <header class="itinerary-story__intro">
-    <p class="itinerary-story__kicker">Morocco &middot; Access &amp; Craft</p>
+    <p class="itinerary-story__kicker">Morocco &middot; Designed for Living</p>
     <h2>Clinic and Classroom in Casablanca</h2>
     <p class="itinerary-story__dek">Morocco was my first stop in Africa and one of two Arabic-speaking countries on my fellowship. It sits as a bridge between donor-dependent, trauma-focused systems in lower-income sub-Saharan Africa and high-income European healthcare models, showing how a rapidly urbanizing system adapts to diabetes and vascular disease while expanding national insurance alongside a growing O&P training pipeline.
     </p>
