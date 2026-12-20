@@ -1,6 +1,6 @@
 ---
 title: "Morocco"
-permalink: /keegan-traveling-fellowship/morocco/
+permalink: /keegan-traveling-fellowship/morocco-N/
 layout: itinerary
 classes: wide custom-page
 author_profile: false
