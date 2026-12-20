@@ -199,7 +199,7 @@ Using Casablanca as my home base, I spent over a month tutoring students and you
       <p class="itinerary-story__eyebrow">An open file</p>
       <h2>Continuing the journey</h2>
       <p>
-        From Casablanca, I’m continuing on to explore how prosthetic care is delivered in the next stop of the fellowship.
+        After Morocco, I’m continuing to explore prosthetic care in northern Africa in Tunisia.
       </p>
     </div>
     <a class="itinerary-story__button" href="/keegan-traveling-fellowship/">
@@ -207,5 +207,3 @@ Using Casablanca as my home base, I spent over a month tutoring students and you
     </a>
   </footer>
 </div>
-
-*This is for informational purposes only. For medical advice or diagnosis, consult a professional. AI responses may include mistakes.*
