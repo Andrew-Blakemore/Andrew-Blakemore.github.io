@@ -5,12 +5,12 @@ layout: itinerary
 classes: wide custom-page
 author_profile: false
 header:
-  image: /assets/img/keegan/morocco/morocco-hero.webp
+  image: /assets/img/keegan/morocco/casablanca-hero.webp
 ---
 
 <div class="itinerary-story itinerary-story--field-report" data-itinerary-visit-switcher>
   <header class="itinerary-story__intro">
-    <p class="itinerary-story__kicker">Morocco &middot; [Subtitle]</p>
+    <p class="itinerary-story__kicker">Morocco &middot; Designed for Living</p>
     <h2>[Headline]</h2>
     <p class="itinerary-story__dek">My visit to Morocco was unique in more ways than one. As my first stop in Africa, it was the first country on my fellowship where the language barrier became a considerable daily hurdle, with the exception of Datça in Turkey. It was also my longest stay to date. After spending three weeks in Turkey and one week in Poland, I settled into Morocco for roughly five weeks. During that time, I volunteered at an English academy in Casablanca in exchange for housing, giving me a home base to explore the surrounding region. Over the course of those five weeks, I also traveled to Rabat, Marrakech, Imlil, Tangier, and Chefchaouen, opening the door for conversations with prosthesis users navigating vastly different environments. Here, I focus on a prosthetic clinic I visited in Casablanca, alongside a look at the English school where I volunteered.</p>
     <aside class="itinerary-story__note" aria-label="Field note">
@@ -19,23 +19,23 @@ header:
     </aside>
     <nav class="itinerary-story__index itinerary-story__visit-index" aria-label="Morocco experiences" data-itinerary-visit-nav>
       <a class="is-active" href="#ht-ortho">HT Ortho</a>
-      <a href="#english-academy">English Academy</a>
+      <a href="#dar-america">Dar America</a>
     </nav>
     <div class="itinerary-story__visit-profiles" data-itinerary-visit-group>
       <section class="itinerary-story__visit-profile" id="ht-ortho" data-itinerary-visit="ht-ortho">
         <dl class="itinerary-story__facts">
           <div><dt>Organization</dt><dd>HT Ortho</dd></div>
-          <div><dt>City</dt><dd>Casablanca (in-person visit)</dd></div>
-          <div><dt>Scope</dt><dd>Custom lower- &amp; upper-limb prosthetics and orthotics</dd></div>
+          <div><dt>City</dt><dd>Casablanca</dd></div>
+          <div><dt>Scope</dt><dd>Clinical care</dd></div>
           <div><dt>Date visited</dt><dd>November 5, 2026</dd></div>
         </dl>
       </section>
-      <section class="itinerary-story__visit-profile" id="english-academy" data-itinerary-visit="english-academy" hidden>
+      <section class="itinerary-story__visit-profile" id="dar-america" data-itinerary-visit="dar-america" hidden>
         <dl class="itinerary-story__facts">
-          <div><dt>Organization</dt><dd>[English Academy]</dd></div>
+          <div><dt>Organization</dt><dd>Dar America</dd></div>
           <div><dt>City</dt><dd>Casablanca</dd></div>
           <div><dt>Scope</dt><dd>[Scope]</dd></div>
-          <div><dt>Dates</dt><dd>[Dates]</dd></div>
+          <div><dt>Dates</dt><dd>October 28 - December 2, 2026</dd></div>
         </dl>
       </section>
     </div>
@@ -63,11 +63,11 @@ header:
           <figcaption>Street-level exterior of HT Ortho in Casablanca’s Quartier des Hôpitaux, with bilingual Arabic and French signage reading <em>Centre d’Appareillage Orthopédique sur Mesure</em>.</figcaption>
         </figure>
         <figure class="itinerary-story__body-copy" style="margin: 0;">
-          <img src="/assets/img/keegan/morocco/ht-ortho-lobby.webp"
+          <img src="/assets/img/keegan/morocco/ht-ortho-lobby-display.webp"
             alt="Interior lobby of HT Ortho featuring a greenery wall beneath the stairs lined with custom pediatric and adult prostheses, orthoses, and crutches beside the Salle de Prothèses door."
             loading="lazy" decoding="async"
             style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-          <figcaption>Inside the clinic lobby, where custom pediatric and adult sockets, braces, and mobility aids line the wall outside the fitting room.</figcaption>
+          <figcaption>Inside the clinic lobby, where custom sockets and other mobility aids line the wall outside the fitting room.</figcaption>
         </figure>
       </div>
       </div>
@@ -80,7 +80,7 @@ header:
         During my visit to Casablanca, I had the opportunity to meet with HT Ortho’s owner, tour the facility, and discuss the realities of his practice. Unlike larger clinics in Europe or North America that outsource socket fabrication to central manufacturing hubs, HT Ortho completes every step of the process under one roof. The entire operation is run by a tight-knit team of five: the owner, one additional prosthetist, and three technicians.
       </p>
       <figure class="itinerary-story__body-copy">
-        <img src="/assets/img/keegan/morocco/technician-assembly.webp"
+        <img src="/assets/img/keegan/morocco/prosthetic-leg-assembly.webp"
           alt="An HT Ortho technician standing at a pegboard workbench assembling a lower-limb prosthetic socket, pylon, and foot."
           loading="lazy" decoding="async"
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
@@ -92,14 +92,14 @@ header:
       </p>
       <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;">
         <figure class="itinerary-story__body-copy" style="margin: 0;">
-          <img src="/assets/img/keegan/morocco/plaster-station.webp"
+          <img src="/assets/img/keegan/morocco/plaster-room.webp"
             alt="HT Ortho's wet plaster modification station with a positive residual-limb cast, mixing buckets, sink, and reinforcement rods."
             loading="lazy" decoding="async"
             style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
           <figcaption>The wet plaster modification station used to pour, shape, and finish positive residual-limb molds.</figcaption>
         </figure>
         <figure class="itinerary-story__body-copy" style="margin: 0;">
-          <img src="/assets/img/keegan/morocco/vacuum-station.webp"
+          <img src="/assets/img/keegan/morocco/vacuum-forming-station.webp"
             alt="Vacuum-forming station in the HT Ortho workshop holding a positive plaster mold mounted on a metal jig."
             loading="lazy" decoding="async"
             style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
