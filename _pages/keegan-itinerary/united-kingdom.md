@@ -595,6 +595,18 @@ header:
     </section>
   </div>
 
+  
+    <aside class="itinerary-story__next" id="future-visits">
+    <div>
+      <p class="itinerary-story__eyebrow">Questions carried forward</p>
+      <h2>What I’ll look for in future visits:</h2>
+    </div>
+    <ul>
+      <li>When a person's path to limb loss, whether an accident, military service, or illness, determines the quality of prosthetic care they receive, how do we build a system where everyone gets what they need to thrive?</li>
+      <li>As prosthetic providers consolidate into larger networks and manufacturing groups, how do we ensure clinicians remain free to prescribe what is best for the patient rather than what is best for the business?</li>
+      <li>In healthcare systems pressured to cut costs and log high appointment numbers, how do we shift the focus from simply delivering a device to improving someone's daily life?</li>
+    </ul>
+  </aside>
     <footer class="itinerary-story__footer">
     <div>
       <p class="itinerary-story__eyebrow">An open file</p>
