@@ -11,8 +11,8 @@ header:
 <div class="itinerary-story itinerary-story--field-report" data-itinerary-visit-switcher>
   <header class="itinerary-story__intro">
     <p class="itinerary-story__kicker">Morocco &middot; Designed for Living</p>
-    <h2>[Headline]</h2>
-    <p class="itinerary-story__dek">My visit to Morocco was unique in more ways than one. As my first stop in Africa, it was the first country on my fellowship where the language barrier became a considerable daily hurdle, with the exception of Datça in Turkey. It was also my longest stay to date. After spending three weeks in Turkey and one week in Poland, I settled into Morocco for roughly five weeks. During that time, I volunteered at an English academy in Casablanca in exchange for housing, giving me a home base to explore the surrounding region. Over the course of those five weeks, I also traveled to Rabat, Marrakech, Imlil, Tangier, and Chefchaouen, opening the door for conversations with prosthesis users navigating vastly different environments. Here, I focus on a prosthetic clinic I visited in Casablanca, alongside a look at the English school where I volunteered.</p>
+    <h2>In the Clinic and the Classroom</h2>
+    <p class="itinerary-story__dek">My visit to Morocco was unique in more ways than one. In addition to being my first stop in Africa, it was the first country on my fellowship where the language barrier became a considerable daily hurdle, with the exception of Datça in Turkey. It was also my longest stay to date. After spending three weeks in Turkey and one week in Poland, I settled into Morocco for roughly six weeks. During that time, I volunteered at an English academy in Casablanca in exchange for housing, giving me a home base to explore the surrounding region. Over the course of those six weeks, I also traveled to Rabat, Marrakech, Imlil, Tangier, and Chefchaouen, opening the door for conversations with prosthesis users navigating vastly different environments. Here, I focus on a prosthetic clinic I visited in Casablanca as well as the English school where I volunteered.</p>
     <aside class="itinerary-story__note" aria-label="Field note">
       <p class="itinerary-story__note-label"><strong>Field Note</strong></p>
       <p class="itinerary-story__note-text"><em>This account reflects my own observations and interpretations as an independent observer. It does not represent the views, opinions, or positions of HT Ortho or its employees. Any statements or perspectives attributed to individuals I spoke with are presented as I understood them from our conversations and should not be interpreted as official statements on behalf of the clinic. This account has not been reviewed or endorsed by HT Ortho.</em></p>
@@ -228,14 +228,14 @@ header:
 
   <footer class="itinerary-story__footer">
     <div>
-      <p class="itinerary-story__eyebrow">An open file</p>
+      <p class="itinerary-story__eyebrow">The journey continues</p>
       <h2>Next stop in North Africa</h2>
       <p>
-        From Casablanca, I’m heading east to split my time between a prosthetic technology startup and a public hospital fitting department while managing social media on an educational farm.
+        From Casablanca, I’m heading east to Tunisia, where I'll visit a prosthetic technology startup and a public hospital fitting department while managing social media content on an educational farm.
       </p>
     </div>
     <a class="itinerary-story__button" href="/keegan-traveling-fellowship/">
-      Return to the journey <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      Return to the map <i class="fas fa-arrow-right" aria-hidden="true"></i>
     </a>
   </footer>
 </div>
