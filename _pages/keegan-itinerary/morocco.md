@@ -175,7 +175,7 @@ header:
           <source src="/assets/videos/keegan/above-knee-prosthesis-in-use.webm" type="video/webm">
           Your browser does not support the video tag.
         </video>
-        <figcaption>Walking trial during the above-knee fitting. Notice the audible pumping of air during each step, indicating a suction socket system actively purging air to maintain suspension.</figcaption>
+        <figcaption>A walking trial during the above-knee fitting. Notice the audible pumping of air with each step. This is not how a suction socket should sound, and it points to a loss of airtight seal (often from a loose fit, valve leak, or limb volume loss) causing unwanted pistoning inside the socket.</figcaption>
       </figure>
       </div>
     </section>
