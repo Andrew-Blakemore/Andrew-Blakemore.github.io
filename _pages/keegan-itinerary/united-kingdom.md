@@ -277,9 +277,9 @@ header:
     </section>
     <section class="itinerary-story__section">
       <div>
-      <h2>What I Took Away</h2>
+      <h2>My Biggest Takeaway</h2>
       <p>
-        In Iceland, I had been drawn to the coordination of mechanical parts and software. Amersham showed me another kind of coordination, in this case between a prosthetist and physiotherapist. The device remained central, but its effectiveness depended on this relationship. Before I left, the physiotherapist pointed toward changes she hoped to see shape the prosthetic landscape in the near future, including developments in osseointegration, scanning technology, device robustness, and battery life. Those conversations will be worth returning to.
+        In Iceland, I had been drawn to the coordination of mechanical parts and software. Amersham showed me another kind of coordination, in this case between a prosthetist and physiotherapist. The device remained central, but its effectiveness depended on this relationship. Before I left, the physiotherapist pointed toward changes she hoped to see shape the prosthetic landscape in the near future, including developments in osseointegration, scanning technology, device robustness, and battery life. Those topics will be worth returning to throughout my travels.
       </p>
     <figure class="itinerary-story__body-copy">
       <img src="/assets/img/keegan/united-kingdom/andrew-and-kat-amersham-clinic.webp"
@@ -564,7 +564,7 @@ header:
         At the V&amp;A, I came across several self-portraits by Japanese multimedia artist Mari Katayama, from her series titled <em>tree of life</em>.
       </p>
       <p>
-        The series grew from the artist’s interest in how images can be reproduced and reshaped, and how other people’s expectations shape our relationship with our bodies. She built the mirrored setting in her studio and photographed herself, taking control of both sides of the camera. As <a href="https://www.yutakakikutakegallery.com/exhibitions/tree-of-life/" target="_blank" rel="noopener noreferrer">her gallery’s account of the work</a> explains, that choice also explores the power a photographer holds over the person being photographed.
+        The series grew from the artist’s interest in how other people’s expectations shape our relationship with our bodies. She built a mirrored set in her studio and photographed herself. As <a href="https://www.yutakakikutakegallery.com/exhibitions/tree-of-life/" target="_blank" rel="noopener noreferrer">her gallery’s account of the work</a> explains, this setup also explores the power a photographer holds over the person being photographed.
       </p>
       </div>
 
@@ -588,7 +588,7 @@ header:
           alt="Detail of a tree of life photograph, showing the artist, her prostheses, and reflected handsewn forms." width="1152" height="1536"
           loading="lazy" decoding="async"
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-        <figcaption>A closer look at the artist’s <em>tree of life</em>, displayed at the V&amp;A.
+        <figcaption>A closer look at a photograph from the artist’s <em>tree of life</em> series, displayed at the V&amp;A.
           <span class="itinerary-story__source"><a href="https://www.yutakakikutakegallery.com/exhibitions/tree-of-life/" target="_blank" rel="noopener noreferrer">Artwork credit and series details</a>. Museum photograph: author, August 30, 2026.</span>
         </figcaption>
       </figure>
@@ -598,9 +598,9 @@ header:
     <footer class="itinerary-story__footer">
     <div>
       <p class="itinerary-story__eyebrow">An open file</p>
-      <h2>Coming soon...</h2>
+      <h2>On to Central Europe</h2>
       <p>
-        I'm off to Central Europe to learn more about prosthetic care in Germany!
+        I’m heading to Germany to explore prosthetic care within one of Europe's largest biotech sectors.
       </p>
     </div>
     <a class="itinerary-story__button" href="/keegan-traveling-fellowship/">
