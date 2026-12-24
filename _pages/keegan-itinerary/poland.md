@@ -10,7 +10,7 @@ header:
 
 <div class="itinerary-story itinerary-story--field-report" data-itinerary-visit-switcher>
   <header class="itinerary-story__intro">
-    <p class="itinerary-story__kicker">Poland &middot; Beyond My Project</p>
+    <p class="itinerary-story__kicker">Poland &middot; Beyond the Project</p>
     <h2>A Week of Conversation in Poland</h2>
     <p class="itinerary-story__dek">A host on Workaway, a platform that connects travelers with hosts for volunteer and cultural exchanges, reached out to me about a weeklong English immersion camp in Poland. They needed tutors, and I liked the idea of getting to know a new city better through the people who lived there. So I signed up and took a coach from Berlin to Poznań.</p>
     <nav class="itinerary-story__index itinerary-story__visit-index" aria-label="Poland experiences" data-itinerary-visit-nav>
@@ -82,6 +82,6 @@ header:
       <h2>Next Stop, the Olive Grove</h2>
       <p>After the camp, I made my way to Turkey, where an olive harvest was waiting for me.</p>
     </div>
-    <a class="itinerary-story__button" href="{{ '/keegan-traveling-fellowship/' | relative_url }}">Back to the journey <span aria-hidden="true">&rarr;</span></a>
+    <a class="itinerary-story__button" href="{{ '/keegan-traveling-fellowship/' | relative_url }}">Back to the map <span aria-hidden="true">&rarr;</span></a>
   </footer>
 </div>
