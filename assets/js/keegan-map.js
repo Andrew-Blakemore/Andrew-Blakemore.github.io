@@ -28,25 +28,13 @@ document.addEventListener("DOMContentLoaded", () => {
   let routeAnimationFrame = null;
 
   const routeStops = stops.filter((s) => s.route !== false);
-  // Both experience types use explicit entries in keegan.md.
-  function experiencesFor(stop) {
-    return Array.isArray(stop.experiences)
-      ? stop.experiences.filter(
-          (story) =>
-            story &&
-            story.published === true &&
-            (story.type === "project" || story.type === "beyond") &&
-            typeof story.title === "string" &&
-            typeof story.url === "string" &&
-            story.url.length > 0
-        )
-      : [];
-  }
+  const routeColor = "#111827";
 
-  const STORY_TYPES = {
-    project: { label: "Designed for Living", color: "#356d8a" },
-    beyond: { label: "Beyond My Project", color: "#995238" },
-  };
+  function entryUrl(stop) {
+    return stop.published === true && typeof stop.url === "string"
+      ? stop.url.trim()
+      : "";
+  }
 
   function escapeHtml(value) {
     return String(value ?? "").replace(/[&<>"']/g, (character) => ({
@@ -58,25 +46,7 @@ document.addEventListener("DOMContentLoaded", () => {
     })[character]);
   }
 
-  // Each published story gets one clickable, color-coded category badge.
-  function storyBadge(story) {
-    const info = STORY_TYPES[story.type];
-    if (!info) return "";
-    const accessibleLabel = `${info.label}: ${story.title}`;
-    return `<a class="keegan-type keegan-type--${story.type} keegan-type--link" href="${escapeHtml(story.url)}" aria-label="${escapeHtml(accessibleLabel)}">${escapeHtml(info.label)}</a>`;
-  }
-
-  function markerBackground(stop) {
-    const kinds = new Set(experiencesFor(stop).map((story) => story.type));
-    if (kinds.has("project") && kinds.has("beyond")) {
-      return "linear-gradient(90deg, #356d8a 50%, #995238 50%)";
-    }
-    if (kinds.has("project")) return STORY_TYPES.project.color;
-    if (kinds.has("beyond")) return STORY_TYPES.beyond.color;
-    return "#111827"; // No published stories yet.
-  }
-
-  function makeMarkerIcon(order, stop) {
+  function makeMarkerIcon(order) {
     return L.divIcon({
       className: "keegan-pin",
       html: `
@@ -84,7 +54,7 @@ document.addEventListener("DOMContentLoaded", () => {
           width: 34px;
           height: 34px;
           border-radius: 999px;
-          background: ${markerBackground(stop)};
+          background: ${routeColor};
           color: white;
           display: flex;
           align-items: center;
@@ -103,7 +73,9 @@ document.addEventListener("DOMContentLoaded", () => {
   function setActiveButton(activeLeg) {
     if (!filterBar) return;
     filterBar.querySelectorAll("button[data-leg]").forEach((button) => {
-      button.classList.toggle("active", button.dataset.leg === activeLeg);
+      const active = button.dataset.leg === activeLeg;
+      button.classList.toggle("active", active);
+      button.setAttribute("aria-pressed", String(active));
     });
   }
 
@@ -142,16 +114,10 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     filteredStops.forEach((stop, idx) => {
-      const stories = experiencesFor(stop);
-      // An article (not a wrapping anchor) allows multiple independent story links.
-      const card = document.createElement("article");
+      const url = entryUrl(stop);
+      const card = document.createElement(url ? "a" : "article");
       card.className = "keegan-card";
-      const storyItems = stories.map((story) => `
-        <li class="keegan-card__story">
-          ${storyBadge(story)}
-          ${story.place ? `<span class="keegan-card__place">${escapeHtml(story.place)}</span>` : ""}
-        </li>
-      `).join("");
+      if (url) card.href = url;
 
       card.innerHTML = `
         <div class="keegan-card__meta">
@@ -160,9 +126,7 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
         <h3>${escapeHtml(stop.name)}</h3>
         <p>${escapeHtml(stop.summary || "")}</p>
-        ${stories.length
-          ? `<ul class="keegan-card__stories">${storyItems}</ul>`
-          : `<p class="keegan-card__upcoming">Stories coming soon</p>`}
+        ${url ? "" : '<p class="keegan-card__upcoming">Coming soon</p>'}
       `;
 
       indexEl.appendChild(card);
@@ -171,7 +135,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   function routeStyle() {
     return {
-      color: "#111827",
+      color: routeColor,
       weight: 3,
       opacity: 0.65,
       dashArray: "6,8",
@@ -180,12 +144,6 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function drawRoute(latlngs) {
-    if (routeAnimationFrame) {
-      window.cancelAnimationFrame(routeAnimationFrame);
-      routeAnimationFrame = null;
-    }
-
-    routeLayer.clearLayers();
     if (latlngs.length < 2) return;
 
     const points = latlngs.map((latlng) => map.latLngToLayerPoint(latlng));
@@ -247,66 +205,46 @@ document.addEventListener("DOMContentLoaded", () => {
   function renderMap(activeLeg, animate = false) {
     const filteredStops = getFilteredStops(activeLeg);
 
+    if (routeAnimationFrame !== null) {
+      window.cancelAnimationFrame(routeAnimationFrame);
+      routeAnimationFrame = null;
+    }
     markerLayer.clearLayers();
     routeLayer.clearLayers();
 
     if (animate) pulseContainers();
 
-    if (filteredStops.length === 0) {
-      map.setView([20, 0], 2);
-      renderIndex(filteredStops);
-      setActiveButton(activeLeg);
-      return;
-    }
-
     const latlngs = filteredStops.map((stop, idx) => {
       const latlng = [stop.lat, stop.lon];
-      const stories = experiencesFor(stop);
-
+      const url = entryUrl(stop);
+      const name = escapeHtml(stop.name);
       const marker = L.marker(latlng, {
-        icon: makeMarkerIcon(idx + 1, stop),
+        icon: makeMarkerIcon(idx + 1),
+        title: stop.name,
       }).addTo(markerLayer);
 
-      const popupStories = stories.map((story) => `
-        <li class="keegan-popup__story">
-          ${storyBadge(story)}
-        </li>
-      `).join("");
-
-      const popupContent = `
-        <strong>${idx + 1}. ${escapeHtml(stop.name)}</strong><br/>
-        ${stop.name === "Kentucky, USA"
-          ? "<span>Starting Point</span>"
-          : stories.length
-            ? `<ul class="keegan-popup__stories">${popupStories}</ul>`
-            : "<span>Coming Soon</span>"}
-      `;
-
-      marker.bindPopup(popupContent);
+      marker.bindPopup(`
+        <strong>${idx + 1}. ${name}</strong><br/>
+        ${url
+          ? `<a href="${escapeHtml(url)}" aria-label="View entry for ${name}">View entry</a>`
+          : "<span>Coming soon</span>"}
+      `);
 
       return latlng;
     });
 
-    if (activeLeg === "overview") {
+    if (activeLeg === "overview" || latlngs.length === 0) {
       map.setView([20, 0], 2);
     } else {
       map.fitBounds(latlngs, { padding: [40, 40] });
     }
 
-    if (animate) {
-      window.requestAnimationFrame(() => drawRoute(latlngs));
+    if (animate && latlngs.length > 1) {
+      routeAnimationFrame = window.requestAnimationFrame(() => drawRoute(latlngs));
     }
 
     renderIndex(filteredStops);
     setActiveButton(activeLeg);
-  }
-
-  if (filterBar) {
-    filterBar.addEventListener("click", (event) => {
-      const button = event.target.closest("button[data-leg]");
-      if (!button) return;
-      renderMap(button.dataset.leg, true);
-    });
   }
 
   renderMap("overview", false);
@@ -314,11 +252,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const routeObserver = new IntersectionObserver(
     (entries) => {
       if (!entries.some((entry) => entry.isIntersecting)) return;
-      const overviewLatLngs = getFilteredStops("overview").map((stop) => [
-        stop.lat,
-        stop.lon,
-      ]);
-      drawRoute(overviewLatLngs);
+      drawRoute(routeStops.map((stop) => [stop.lat, stop.lon]));
       routeObserver.disconnect();
     },
     {
@@ -328,6 +262,16 @@ document.addEventListener("DOMContentLoaded", () => {
   );
 
   routeObserver.observe(mapEl);
+
+  if (filterBar) {
+    filterBar.addEventListener("click", (event) => {
+      const button = event.target.closest("button[data-leg]");
+      if (!button) return;
+      // A filter can be selected before the map first scrolls into view.
+      routeObserver.disconnect();
+      renderMap(button.dataset.leg, true);
+    });
+  }
 
   const revealObserver = new IntersectionObserver(
     (entries) => {
