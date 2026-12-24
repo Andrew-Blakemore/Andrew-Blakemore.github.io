@@ -259,14 +259,14 @@ The challenge for the clinic is knowing when that’s happening. After three mon
   </aside>
     <footer class="itinerary-story__footer">
     <div>
-      <p class="itinerary-story__eyebrow">An open file</p>
+      <p class="itinerary-story__eyebrow">The journey continues</p>
       <h2>A change of pace in Poland</h2>
       <p>
         From Berlin, I’m off to tutor at a weeklong English immersion camp near Poznań.
       </p>
     </div>
     <a class="itinerary-story__button" href="/keegan-traveling-fellowship/">
-      Return to the journey <i class="fas fa-arrow-right" aria-hidden="true"></i>
+      Return to the map <i class="fas fa-arrow-right" aria-hidden="true"></i>
     </a>
   </footer>
 </div>
