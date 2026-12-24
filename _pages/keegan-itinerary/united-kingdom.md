@@ -609,7 +609,7 @@ header:
   </aside>
     <footer class="itinerary-story__footer">
     <div>
-      <p class="itinerary-story__eyebrow">An open file</p>
+      <p class="itinerary-story__eyebrow">The journey continues</p>
       <h2>On to Central Europe</h2>
       <p>
         I’m heading to Germany to explore prosthetic care within one of Europe's largest biotech sectors.
