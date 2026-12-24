@@ -90,7 +90,7 @@ header:
       <p>
         Walking through the workshop, I recognized many of the standard clinical zones I had seen elsewhere, including a plaster modification station, a vacuum-forming station, a lamination and grinding area, and a dedicated fitting and gait-training room.
       </p>
-      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;">
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: center;">
         <figure class="itinerary-story__body-copy" style="margin: 0;">
           <img src="/assets/img/keegan/morocco/plaster-room.webp"
             alt="HT Ortho's wet plaster modification station with a positive residual-limb cast, mixing buckets, sink, and reinforcement rods."
@@ -110,7 +110,7 @@ header:
       <p>
         Alongside those stations were other familiar hallmarks of prosthetic care: rows of organized component storage and handwritten transfemoral measurement sheets.
       </p>
-      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;">
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: center;">
         <figure class="itinerary-story__body-copy" style="margin: 0;">
           <img src="/assets/img/keegan/morocco/transfemoral-measurement-sheet.webp"
             alt="A handwritten HT Ortho Prothèse Fémorale intake sheet recording residual-limb circumferences, foot size, and build height."
