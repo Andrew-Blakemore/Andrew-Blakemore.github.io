@@ -108,10 +108,10 @@ header:
 
   <footer class="itinerary-story__footer">
     <div>
-      <p class="itinerary-story__eyebrow">Beyond the Project</p>
+      <p class="itinerary-story__eyebrow">The journey continues</p>
       <h2>That's a Wrap</h2>
       <p>Turkey marked my final stop in Europe. Follow along as I cross the Mediterranean to Morocco and begin the African leg of my fellowship.</p>
     </div>
-    <a class="itinerary-story__button" href="{{ '/keegan-traveling-fellowship/' | relative_url }}">Back to the journey <span aria-hidden="true">&rarr;</span></a>
+    <a class="itinerary-story__button" href="{{ '/keegan-traveling-fellowship/' | relative_url }}">Return to the map <span aria-hidden="true">&rarr;</span></a>
   </footer>
 </div>
