@@ -46,13 +46,13 @@ header:
       <div class="itinerary-story__opening-copy">
       <h2>Prosthetic Care in Morocco</h2>
       <p>
-        Healthcare coverage in Morocco has undergone significant expansion in recent years through the rollout of Mandatory Health Insurance, known as <em>Assurance Maladie Obligatoire</em> (AMO). Salaried private-sector employees are covered through the National Social Security Fund (CNSS), public-sector employees fall under CNOPS, and low-income citizens previously enrolled in the RAMED medical assistance program were transitioned into state-subsidized AMO tracks.
+        Healthcare coverage in Morocco has undergone significant expansion in recent years through the rollout of Mandatory Health Insurance, known as <em>Assurance Maladie Obligatoire</em> (AMO). Salaried private-sector employees are covered through the National Social Security Fund (CNSS), public-sector employees fall under the National Fund of Social Welfare Organization (CNOPS), and low-income citizens previously enrolled in the Medical Assistance Scheme (RAMED) were transitioned into a state-subsidized AMO track (AMO Tadamon).
       </p>
       <p>
         In theory, these funds reimburse a percentage of prescribed medical devices based on national reference tariffs. In practice, however, coverage for custom prostheses remains fragmented. High-cost components frequently exceed standard reimbursement ceilings, and many self-employed or informal workers remain uninsured or underinsured. While some public hospitals and charitable foundations offer basic mobility aids, most custom prosthetic fabrication happens in independent private orthopedic centers (<em>centres d'appareillage orthopédique</em>).
       </p>
       <p>
-        HT Ortho, located in Casablanca’s Quartier des Hôpitaux, operates within this private clinical sector. Founded and led by orthoprosthetist Hassan Taghzaoui, the clinic designs and fabricates custom lower- and upper-limb prostheses, orthoses, and scoliosis braces for patients across the country.
+        HT Ortho, located in Casablanca’s <em>Quartier des Hôpitaux</em>, operates within this private clinical sector. Founded and led by orthoprosthetist Hassan Taghzaoui, the clinic designs and fabricates custom lower- and upper-limb prostheses, orthoses, and scoliosis braces for patients across the country.
       </p>
       <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;">
         <figure class="itinerary-story__body-copy" style="margin: 0;">
@@ -60,7 +60,7 @@ header:
             alt="Street-level storefront of HT Ortho in Casablanca displaying bilingual Arabic and French signage reading Centre d'Appareillage Orthopédique sur Mesure."
             loading="lazy" decoding="async"
             style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-          <figcaption>Street-level exterior of HT Ortho in Casablanca’s Quartier des Hôpitaux, with bilingual Arabic and French signage reading <em>Centre d’Appareillage Orthopédique sur Mesure</em>.</figcaption>
+          <figcaption>The street-level exterior of HT Ortho.</figcaption>
         </figure>
         <figure class="itinerary-story__body-copy" style="margin: 0;">
           <img src="/assets/img/keegan/morocco/ht-ortho-lobby-display.webp"
@@ -84,7 +84,7 @@ header:
           alt="An HT Ortho technician standing at a pegboard workbench assembling a lower-limb prosthetic socket, pylon, and foot."
           loading="lazy" decoding="async"
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-        <figcaption>One of HT Ortho’s three technicians assembling a lower-limb prosthesis at the bench—reflecting the hands-on role the team plays in fabricating, laminating, and assembling components in-house.</figcaption>
+        <figcaption>One of HT Ortho’s technicians assembling a lower-limb prosthesis at the bench.</figcaption>
       </figure>
       <br>
       <p>
@@ -108,7 +108,7 @@ header:
       </div>
       <br>
       <p>
-        Alongside those stations were other familiar fixtures of prosthetic care: rows of organized component storage and handwritten transfemoral measurement sheets.
+        Alongside those stations were other familiar hallmarks of prosthetic care: rows of organized component storage and handwritten transfemoral measurement sheets.
       </p>
       <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;">
         <figure class="itinerary-story__body-copy" style="margin: 0;">
@@ -116,14 +116,14 @@ header:
             alt="A handwritten HT Ortho Prothèse Fémorale intake sheet recording residual-limb circumferences, foot size, and build height."
             loading="lazy" decoding="async"
             style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-          <figcaption>A handwritten transfemoral (<em>Prothèse Fémorale</em>) measurement sheet. In most clinics I visited, prosthetists still take and record these measurements manually.</figcaption>
+          <figcaption>A handwritten transfemoral (<em>Prothèse Fémorale</em>) measurement sheet. In most clinics I've visited, prosthetists still take and record these measurements manually.</figcaption>
         </figure>
         <figure class="itinerary-story__body-copy" style="margin: 0;">
           <img src="/assets/img/keegan/morocco/component-storage.webp"
             alt="Floor-to-ceiling workshop shelving stocked with modular prosthetic adapters, pylons, tubes, and yellow hardware bins."
             loading="lazy" decoding="async"
             style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-          <figcaption>Floor-to-ceiling workshop shelving stocked with modular pylons, pyramid adapters, and prosthetic hardware.</figcaption>
+          <figcaption>Floor-to-ceiling workshop shelving stocked with modular pylons, pyramid adapters, and other pieces of prosthetic hardware.</figcaption>
         </figure>
       </div>
       <br>
@@ -175,7 +175,7 @@ header:
           <source src="/assets/videos/keegan/morocco-fitting-walk.mp4" type="video/mp4">
           Your browser does not support the video tag.
         </video>
-        <figcaption>Walking trial during the above-knee fitting. Notice the audible pumping of air during each step, indicating a suction/expulsion-valve socket system actively purging air to maintain suspension.</figcaption>
+        <figcaption>Walking trial during the above-knee fitting. Notice the audible pumping of air during each step, indicating a suction socket system actively purging air to maintain suspension.</figcaption>
       </figure>
       </div>
     </section>
@@ -184,7 +184,7 @@ header:
       <div class="itinerary-story__opening-copy">
       <h2>Financial Hurdles and Future Advances</h2>
       <p>
-        When I asked the owner about the biggest barrier to care in Morocco, he did not point to supply chains or technical training. Instead, he pointed directly to cost. While the clinic sees a steadily growing number of patients each year, he estimates that only about 20 of their 250 to 300 annual patients have insurance coverage. The remaining patients must pay entirely out of pocket. Even so, the clinic frequently builds prostheses at heavily reduced rates—sometimes charging only enough to cover raw material costs while waiving labor fees so a patient can walk out with a functioning limb.
+        When I asked the owner about the biggest barrier to care in Morocco, he did not point to supply chains or technical training. Instead, he pointed directly to cost. While the clinic sees a steadily growing number of patients each year, he estimates that only about 20 of their 250 to 300 annual patients have insurance coverage. The remaining patients must pay entirely out of pocket. Even so, the clinic frequently builds prostheses at heavily reduced rates, sometimes charging only enough to cover raw material costs while waiving labor fees so a patient can walk out with a functioning limb.
       </p>
       <p>
         Ongoing maintenance creates a secondary financial hurdle, particularly when it comes to prosthetic liners. Standard silicone or gel liners typically cost upwards of $100 USD, with specialized sealing or urethane models reaching $300 to $425 USD. Even with daily washing and careful maintenance, a liner’s functional lifespan is generally only 6 to 12 months before the material tears or loses elasticity. Because most patients cannot afford recurring replacement costs, they often rely on inexpensive prosthetic socks as the interface between their skin and the foam inner socket. While practical, wearing socks inside a suction socket compromises the airtight seal, leading to air leaks, pistoning, and a looser overall fit.
@@ -194,7 +194,7 @@ header:
           alt="A packaged beige knitted prosthetic sock held in hand inside the clinic."
           loading="lazy" decoding="async"
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-        <figcaption>A knitted prosthetic sock in its packaging, used as an affordable everyday interface between the skin and foam inner socket when recurring liner replacements are out of reach.</figcaption>
+        <figcaption>A prosthetic sock in its packaging, used as an affordable everyday interface between the skin and foam inner socket when liner replacements are out of reach.</figcaption>
       </figure>
       <br>
       <p>
@@ -205,7 +205,7 @@ header:
           alt="Passive cosmetic silicone partial-hand and finger prostheses resting on clinic paperwork beside a prosthetic knee unit."
           loading="lazy" decoding="async"
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-        <figcaption>Passive cosmetic hand and finger prostheses on the clinic desk—the kind of smaller, intricate upper-limb components where 3D printing could lower costs and expand custom options.</figcaption>
+        <figcaption>Passive cosmetic hand and finger prostheses in the clinic. These are the kind of smaller, intricate upper-limb components where 3D printing could lower costs and expand custom options.</figcaption>
       </figure>
       </div>
     </section>
@@ -229,7 +229,7 @@ header:
   <footer class="itinerary-story__footer">
     <div>
       <p class="itinerary-story__eyebrow">The journey continues</p>
-      <h2>Next stop in North Africa</h2>
+      <h2>Another stop in North Africa</h2>
       <p>
         From Casablanca, I’m heading east to Tunisia, where I'll visit a prosthetic technology startup and a public hospital fitting department while managing social media content on an educational farm.
       </p>
