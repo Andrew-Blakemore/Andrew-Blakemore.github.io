@@ -220,9 +220,10 @@ header:
       <h2>What I’ll look for in future visits:</h2>
     </div>
     <ul>
-      <li></li>
-      <li></li>
-      <li></li>
+      <li>How do clinicians balance ideal biomechanical performance with long-term affordability and maintenance?</li>
+      <li>Where does the financial burden fall when public insurance ceilings fall short of real fabrication costs?</li>
+      <li>What specific clinical or manufacturing bottlenecks are realistic candidates for emerging technologies like 3D printing?
+</li>
     </ul>
   </aside>
 
