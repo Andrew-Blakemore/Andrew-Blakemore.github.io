@@ -386,7 +386,7 @@ I came to Iceland curious about how a country with such a small population has h
     </p>
   </div>
   <a class="itinerary-story__button" href="/keegan-traveling-fellowship/">
-    Return to the journey <i class="fas fa-arrow-right" aria-hidden="true"></i>
+    Return to the map <i class="fas fa-arrow-right" aria-hidden="true"></i>
   </a>
 </footer>
 </div>
