@@ -32,10 +32,10 @@ header:
       </section>
       <section class="itinerary-story__visit-profile" id="dar-america" data-itinerary-visit="dar-america" hidden>
         <dl class="itinerary-story__facts">
-          <div><dt>Organization</dt><dd>Dar America</dd></div>
+          <div><dt>Host</dt><dd>Dar America</dd></div>
           <div><dt>City</dt><dd>Casablanca</dd></div>
-          <div><dt>Scope</dt><dd>[Scope]</dd></div>
-          <div><dt>Dates</dt><dd>October 28 - December 2, 2026</dd></div>
+          <div><dt>Activity</dt><dd>English tutoring</dd></div>
+          <div><dt>Duration</dt><dd>Five weeks</dd></div>
         </dl>
       </section>
     </div>
@@ -112,14 +112,14 @@ header:
       </p>
       <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;">
         <figure class="itinerary-story__body-copy" style="margin: 0;">
-          <img src="/assets/img/keegan/morocco/measurement-sheet.webp"
+          <img src="/assets/img/keegan/morocco/transfemoral-measurement-sheet.webp"
             alt="A handwritten HT Ortho Prothèse Fémorale intake sheet recording residual-limb circumferences, foot size, and build height."
             loading="lazy" decoding="async"
             style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
           <figcaption>A handwritten transfemoral (<em>Prothèse Fémorale</em>) measurement sheet. In most clinics I've visited, prosthetists still take and record these measurements manually.</figcaption>
         </figure>
         <figure class="itinerary-story__body-copy" style="margin: 0;">
-          <img src="/assets/img/keegan/morocco/component-storage.webp"
+          <img src="/assets/img/keegan/morocco/prosthetic-components.webp"
             alt="Floor-to-ceiling workshop shelving stocked with modular prosthetic adapters, pylons, tubes, and yellow hardware bins."
             loading="lazy" decoding="async"
             style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
@@ -146,7 +146,7 @@ header:
           <figcaption>An unshaped conical foam blank (size small) before heating and molding.</figcaption>
         </figure>
         <figure class="itinerary-story__body-copy" style="margin: 0;">
-          <img src="/assets/img/keegan/morocco/foam-insert-formed.webp"
+          <img src="/assets/img/keegan/morocco/thermoformed-foam-insert.webp"
             alt="A thermoformed peach closed-cell foam inner socket contoured to the shape of a residual limb."
             loading="lazy" decoding="async"
             style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
@@ -172,7 +172,7 @@ header:
         <video controls playsinline preload="metadata"
           aria-label="Patient walking alongside parallel bars during an above-knee prosthetic fitting at HT Ortho."
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-          <source src="/assets/videos/keegan/morocco-fitting-walk.mp4" type="video/mp4">
+          <source src="/assets/videos/keegan/above-knee-prosthesis-in-use.webm" type="video/webm">
           Your browser does not support the video tag.
         </video>
         <figcaption>Walking trial during the above-knee fitting. Notice the audible pumping of air during each step, indicating a suction socket system actively purging air to maintain suspension.</figcaption>
@@ -201,7 +201,7 @@ header:
         Looking ahead, the prosthetist expressed optimism about how 3D printing could gradually reshape access in Morocco. Having watched orthotics companies increasingly adopt additive manufacturing, he believes it will still take time before full weight-bearing prosthetic sockets can be 3D printed efficiently and consistently at scale in local clinics. However, he is excited by recent progress from companies developing 3D-printed partial-hand and finger components—smaller, intricate devices where additive manufacturing can lower costs and customize fit without requiring heavy industrial infrastructure.
       </p>
       <figure class="itinerary-story__body-copy">
-        <img src="/assets/img/keegan/morocco/cosmetic-hand-fingers.webp"
+        <img src="/assets/img/keegan/morocco/cosmetic-hand-and-finger-prostheses.webp"
           alt="Passive cosmetic silicone partial-hand and finger prostheses resting on clinic paperwork beside a prosthetic knee unit."
           loading="lazy" decoding="async"
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
@@ -211,7 +211,7 @@ header:
     </section>
   </div>
 
-  <div class="itinerary-story__visit-content" data-itinerary-visit="english-academy" hidden>
+  <div class="itinerary-story__visit-content" data-itinerary-visit="dar-america" hidden>
   </div>
 
   <aside class="itinerary-story__next" id="future-visits">
