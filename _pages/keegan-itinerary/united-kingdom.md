@@ -282,7 +282,7 @@ header:
         In Iceland, I had been drawn to the coordination of mechanical parts and software. Amersham showed me another kind of coordination, in this case between a prosthetist and physiotherapist. The device remained central, but its effectiveness depended on this relationship. Before I left, the physiotherapist pointed toward changes she hoped to see shape the prosthetic landscape in the near future, including developments in osseointegration, scanning technology, device robustness, and battery life. Those topics will be worth returning to throughout my travels.
       </p>
     <figure class="itinerary-story__body-copy">
-      <img src="/assets/img/keegan/united-kingdom/andrew-and-kat-amersham-clinic.webp"
+      <img src="/assets/img/keegan/united-kingdom/andrew-at-amersham-clinic.webp"
         alt="The author and the physiotherapist standing beside the Dorset Orthopaedic display in Amersham." width="2560" height="3413"
         loading="lazy" decoding="async"
         style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
