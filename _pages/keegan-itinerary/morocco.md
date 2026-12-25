@@ -54,7 +54,7 @@ header:
       <p>
         HT Ortho, located in Casablanca’s <em>Quartier des Hôpitaux</em>, operates within this private clinical sector. Founded and led by orthoprosthetist Hassan Taghzaoui, the clinic designs and fabricates custom lower- and upper-limb prostheses, orthoses, and scoliosis braces for patients across the country.
       </p>
-      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;">
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: center;">
         <figure class="itinerary-story__body-copy" style="margin: 0;">
           <img src="/assets/img/keegan/morocco/ht-ortho-storefront.webp"
             alt="Street-level storefront of HT Ortho in Casablanca displaying bilingual Arabic and French signage reading Centre d'Appareillage Orthopédique sur Mesure."
@@ -72,7 +72,6 @@ header:
       </div>
       </div>
     </section>
-
     <section class="itinerary-story__section itinerary-story__section--opening">
       <div class="itinerary-story__opening-copy">
       <h2>Inside HT Ortho</h2>
@@ -137,7 +136,7 @@ header:
         <li>Closed-cell foam inserts provide extra cushioning over bony prominences, absorb shock, and are easy for technicians to grind down or pad out as a patient's limb volume fluctuates.</li>
         <li>Flexible thermoplastic inner sockets offer a thinner profile, a smoother surface that is easier to clean, and more direct proprioceptive feedback, though they are less forgiving if a residual limb changes shape rapidly.</li>
       </ul>
-      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;">
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: center;">
         <figure class="itinerary-story__body-copy" style="margin: 0;">
           <img src="/assets/img/keegan/morocco/foam-cone-blank.webp"
             alt="An unshaped peach-colored conical closed-cell foam blank stamped with size S held by hand."
