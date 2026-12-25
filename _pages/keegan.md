@@ -152,7 +152,7 @@ author_profile: false
       lon: -7.5898,
       summary: "October 25 – December 8, 2026",
       url: "{{ '/keegan-traveling-fellowship/morocco/' | relative_url }}",
-      published: false,
+      published: true,
       route: true
     },
     {
