@@ -216,20 +216,20 @@ header:
       </p>
       <figure class="itinerary-story__body-copy">
         <img src="/assets/img/keegan/morocco/dar-america-lobby.webp"
-          alt="The lobby of Dar America."
+          alt="Moroccan and U.S. flags flank the “Dar America English Communication” sign behind the reception desk."
           loading="lazy" decoding="async"
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-        <figcaption>The lobby of Dar America.</figcaption>
+        <figcaption>The lobby inside Dar America.</figcaption>
       </figure>
       <br>
       <p>I tutored students across a mix of formats, from leading classes at the school to meeting learners at their homes or offices and joining them on Google Meet calls. Sessions ran anywhere from 30 minutes to two hours, totaling about 15 to 20 hours a week, and covered everything from grammar and vocabulary review to open conversation practice.
       </p>
       <figure class="itinerary-story__body-copy">
         <img src="/assets/img/keegan/morocco/dar-america-classroom.webp"
-          alt="A classroom in Dar America."
+          alt="A teacher in a blue dress stands beside a whiteboard with two columns of numbers beneath a Statue of Liberty mural."
           loading="lazy" decoding="async"
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-        <figcaption>A teacher at the front of one of the classrooms in Dar America.</figcaption>
+        <figcaption>Another teacher at the front of one of the classrooms in Dar America.</figcaption>
       </figure>
       <br>
       <p>    
@@ -237,14 +237,14 @@ One of my favorite parts of the experience was getting to pick up some Darija al
       </p>
       <figure class="itinerary-story__body-copy">
         <img src="/assets/img/keegan/morocco/darija-notes.webp"
-          alt="A page of Darija notes."
+          alt="Handwritten notes on graph paper pair English phrases with Darija in Latin letters. Three columns of numbers fill the lower half."
           loading="lazy" decoding="async"
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
         <figcaption>A page of my Darija notes.</figcaption>
       </figure>
       <br>    
   </div>
-  <aside class="itinerary-story__next" id="future-visits">
+  <aside class="itinerary-story__next" id="future-visits" data-itinerary-visit="ht-ortho">
     <div>
       <p class="itinerary-story__eyebrow">Questions carried forward</p>
       <h2>What I’ll look for in future visits:</h2>
