@@ -212,6 +212,23 @@ header:
   </div>
 
   <div class="itinerary-story__visit-content" data-itinerary-visit="dar-america" hidden>
+      <p>I spent five weeks volunteering at Dar America, an English language academy in downtown Casablanca.
+      </p>
+      <figure class="itinerary-story__body-copy">
+        <img src="/assets/img/keegan/morocco/dar-america-lobby.webp"
+          alt="The lobby of Dar America."
+          loading="lazy" decoding="async"
+          style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+        <figcaption>The lobby of Dar America.</figcaption>
+      </figure>
+      <br>
+      <p>I tutored students across a mix of formats—leading classes at the school, meeting learners at their homes or offices, and jumping on Google Meet calls. Sessions ran anywhere from 30 minutes to two hours, totaling about 15 to 20 hours a week, and covered everything from grammar and vocabulary review to open conversation practice.
+      </p>
+[image of Darija America classroom]
+      <p>    
+One of my favorite parts of the experience was getting to pick up some Darija along the way. We met twice a week to go over everyday words and phrases, which I put straight to use in the souks and around town.
+      </p>
+[image of Darija notes]    
   </div>
 
   <aside class="itinerary-story__next" id="future-visits">
