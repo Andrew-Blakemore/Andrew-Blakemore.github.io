@@ -222,15 +222,28 @@ header:
         <figcaption>The lobby of Dar America.</figcaption>
       </figure>
       <br>
-      <p>I tutored students across a mix of formats—leading classes at the school, meeting learners at their homes or offices, and jumping on Google Meet calls. Sessions ran anywhere from 30 minutes to two hours, totaling about 15 to 20 hours a week, and covered everything from grammar and vocabulary review to open conversation practice.
+      <p>I tutored students across a mix of formats, from leading classes at the school to meeting learners at their homes or offices and joining them on Google Meet calls. Sessions ran anywhere from 30 minutes to two hours, totaling about 15 to 20 hours a week, and covered everything from grammar and vocabulary review to open conversation practice.
       </p>
-[image of Darija America classroom]
+      <figure class="itinerary-story__body-copy">
+        <img src="/assets/img/keegan/morocco/dar-america-classroom.webp"
+          alt="A classroom in Dar America."
+          loading="lazy" decoding="async"
+          style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+        <figcaption>A teacher at the front of one of the classrooms in Dar America.</figcaption>
+      </figure>
+      <br>
       <p>    
-One of my favorite parts of the experience was getting to pick up some Darija along the way. We met twice a week to go over everyday words and phrases, which I put straight to use in the souks and around town.
+One of my favorite parts of the experience was getting to pick up some Darija along the way. We met twice a week to go over everyday words and phrases, which I put to use in the souks and other areas around town.
       </p>
-[image of Darija notes]    
+      <figure class="itinerary-story__body-copy">
+        <img src="/assets/img/keegan/morocco/darija-notes.webp"
+          alt="A page of Darija notes."
+          loading="lazy" decoding="async"
+          style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
+        <figcaption>A page of my Darija notes.</figcaption>
+      </figure>
+      <br>    
   </div>
-
   <aside class="itinerary-story__next" id="future-visits">
     <div>
       <p class="itinerary-story__eyebrow">Questions carried forward</p>
