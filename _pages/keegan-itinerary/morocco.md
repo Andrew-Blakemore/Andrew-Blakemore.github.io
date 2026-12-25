@@ -211,7 +211,10 @@ header:
     </section>
   </div>
 
-  <div class="itinerary-story__visit-content" data-itinerary-visit="dar-america" hidden>
+  <div class="itinerary-story__visit-content" data-itinerary-visit="dar-america">
+    <section class="itinerary-story__section itinerary-story__section--opening">
+      <div class="itinerary-story__opening-copy">
+      <h2>Teaching English in Casablanca</h2>
       <p>I spent five weeks volunteering at Dar America, an English language academy in downtown Casablanca.
       </p>
       <figure class="itinerary-story__body-copy">
@@ -242,7 +245,9 @@ One of my favorite parts of the experience was getting to pick up some Darija al
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
         <figcaption>A page of my Darija notes.</figcaption>
       </figure>
-      <br>    
+      <br>
+      </div>
+    </section>
   </div>
   <aside class="itinerary-story__next" id="future-visits" data-itinerary-visit="ht-ortho">
     <div>
