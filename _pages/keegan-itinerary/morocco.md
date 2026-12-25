@@ -49,7 +49,7 @@ header:
         Healthcare coverage in Morocco has undergone significant expansion in recent years through the rollout of Mandatory Health Insurance, known as <em>Assurance Maladie Obligatoire</em> (AMO). Salaried private-sector employees are covered through the National Social Security Fund (CNSS), public-sector employees fall under the National Fund of Social Welfare Organization (CNOPS), and low-income citizens previously enrolled in the Medical Assistance Scheme (RAMED) were transitioned into a state-subsidized AMO track (AMO Tadamon).
       </p>
       <p>
-        In theory, these funds reimburse a percentage of prescribed medical devices based on national reference tariffs. In practice, however, coverage for custom prostheses remains fragmented. High-cost components frequently exceed standard reimbursement ceilings, and many self-employed or informal workers remain uninsured or underinsured. While some public hospitals and charitable foundations offer basic mobility aids, most custom prosthetic fabrication happens in independent private orthopedic centers (<em>centres d'appareillage orthopédique</em>).
+        In theory, these funds reimburse a percentage of the cost of prescribed medical devices based on national reference tariffs. In practice, however, coverage for custom prostheses remains fragmented. High-cost components frequently exceed standard reimbursement ceilings, and many self-employed or informal workers remain uninsured or underinsured. While some public hospitals and charitable foundations offer basic mobility aids, most custom prosthetic fabrication happens in independent private orthopedic centers (<em>centres d'appareillage orthopédique</em>).
       </p>
       <p>
         HT Ortho, located in Casablanca’s <em>Quartier des Hôpitaux</em>, operates within this private clinical sector. Founded and led by orthoprosthetist Hassan Taghzaoui, the clinic designs and fabricates custom lower- and upper-limb prostheses, orthoses, and scoliosis braces for patients across the country.
@@ -135,7 +135,7 @@ header:
       </p>
       <ul>
         <li>Closed-cell foam inserts provide extra cushioning over bony prominences, absorb shock, and are easy for technicians to grind down or pad out as a patient's limb volume fluctuates.</li>
-        <li>Flexible thermoplastic inner sockets offer a thinner profile, smoother surface hygiene, and more direct proprioceptive feedback, though they are less forgiving if a residual limb changes shape rapidly.</li>
+        <li>Flexible thermoplastic inner sockets offer a thinner profile, a smoother surface that is easier to clean, and more direct proprioceptive feedback, though they are less forgiving if a residual limb changes shape rapidly.</li>
       </ul>
       <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem;">
         <figure class="itinerary-story__body-copy" style="margin: 0;">
@@ -175,7 +175,7 @@ header:
           <source src="/assets/videos/keegan/above-knee-prosthesis-in-use.webm" type="video/webm">
           Your browser does not support the video tag.
         </video>
-        <figcaption>A walking trial during the above-knee fitting. Notice the audible pumping of air with each step. This is not how a suction socket should sound, and it points to a loss of airtight seal (often from a loose fit, valve leak, or limb volume loss) causing unwanted pistoning inside the socket.</figcaption>
+        <figcaption>A walking trial during the above-knee fitting. Notice the audible pumping of air with each step. This is not how a suction socket should sound, and it points to a loss of the socket's airtight seal (often from a loose fit, valve leak, or limb volume loss) causing unwanted pistoning inside the socket.</figcaption>
       </figure>
       </div>
     </section>
@@ -184,10 +184,10 @@ header:
       <div class="itinerary-story__opening-copy">
       <h2>Financial Hurdles and Future Advances</h2>
       <p>
-        When I asked the owner about the biggest barrier to care in Morocco, he did not point to supply chains or technical training. Instead, he pointed directly to cost. While the clinic sees a steadily growing number of patients each year, he estimates that only about 20 of their 250 to 300 annual patients have insurance coverage. The remaining patients must pay entirely out of pocket. Even so, the clinic frequently builds prostheses at heavily reduced rates, sometimes charging only enough to cover raw material costs while waiving labor fees so a patient can walk out with a functioning limb.
+        When I asked the owner about the biggest barrier to care in Morocco, he did not point to supply chains or technical training. Instead, he pointed directly to cost. While the clinic sees a steadily growing number of patients each year, he estimates that only about 20 of the 250 to 300 patients the clinic sees each year have insurance coverage. The remaining patients must pay entirely out of pocket. Even so, the clinic frequently builds prostheses at heavily reduced rates, sometimes charging only enough to cover raw material costs while waiving labor fees so a patient can walk out with a functioning limb.
       </p>
       <p>
-        Ongoing maintenance creates a secondary financial hurdle, particularly when it comes to prosthetic liners. Standard silicone or gel liners typically cost upwards of $100 USD, with specialized sealing or urethane models reaching $300 to $425 USD. Even with daily washing and careful maintenance, a liner’s functional lifespan is generally only 6 to 12 months before the material tears or loses elasticity. Because most patients cannot afford recurring replacement costs, they often rely on inexpensive prosthetic socks as the interface between their skin and the foam inner socket. While practical, wearing socks inside a suction socket compromises the airtight seal, leading to air leaks, pistoning, and a looser overall fit.
+        Ongoing maintenance creates a secondary financial hurdle, particularly when it comes to prosthetic liners. Standard silicone or gel liners typically cost upwards of US$100, with specialized sealing or urethane models reaching US$300 to US$425. Even with daily washing and careful maintenance, a liner’s functional lifespan is generally only 6 to 12 months before the material tears or loses elasticity. Because most patients cannot afford recurring replacement costs, they often rely on inexpensive prosthetic socks as the interface between their skin and the foam inner socket. While practical, wearing socks inside a suction socket compromises the airtight seal, leading to air leaks, pistoning, and a looser overall fit.
       </p>
       <figure class="itinerary-story__body-copy">
         <img src="/assets/img/keegan/morocco/prosthetic-sock.webp"
@@ -211,18 +211,18 @@ header:
     </section>
   </div>
 
-  <div class="itinerary-story__visit-content" data-itinerary-visit="dar-america">
+  <div class="itinerary-story__visit-content" data-itinerary-visit="dar-america" hidden>
     <section class="itinerary-story__section itinerary-story__section--opening">
       <div class="itinerary-story__opening-copy">
       <h2>Teaching English in Casablanca</h2>
-      <p>I spent five weeks volunteering at Dar America, an English language academy in downtown Casablanca.
+      <p>I spent five weeks volunteering at Dar America, an English academy in downtown Casablanca.
       </p>
       <figure class="itinerary-story__body-copy">
         <img src="/assets/img/keegan/morocco/dar-america-lobby.webp"
           alt="Moroccan and U.S. flags flank the “Dar America English Communication” sign behind the reception desk."
           loading="lazy" decoding="async"
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-        <figcaption>The lobby inside Dar America.</figcaption>
+        <figcaption>The lobby at Dar America.</figcaption>
       </figure>
       <br>
       <p>I tutored students across a mix of formats, from leading classes at the school to meeting learners at their homes or offices and joining them on Google Meet calls. Sessions ran anywhere from 30 minutes to two hours, totaling about 15 to 20 hours a week, and covered everything from grammar and vocabulary review to open conversation practice.
@@ -232,11 +232,10 @@ header:
           alt="A teacher in a blue dress stands beside a whiteboard with two columns of numbers beneath a Statue of Liberty mural."
           loading="lazy" decoding="async"
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
-        <figcaption>Another teacher at the front of one of the classrooms in Dar America.</figcaption>
+        <figcaption>Another teacher at the front of a Dar America classroom.</figcaption>
       </figure>
       <br>
-      <p>    
-One of my favorite parts of the experience was getting to pick up some Darija along the way. We met twice a week to go over everyday words and phrases, which I put to use in the souks and other areas around town.
+      <p>One of my favorite parts of the experience was getting to pick up some Darija along the way. We met twice a week to go over everyday words and phrases, which I put to use in the souks and other areas around town.
       </p>
       <figure class="itinerary-story__body-copy">
         <img src="/assets/img/keegan/morocco/darija-notes.webp"
@@ -245,7 +244,6 @@ One of my favorite parts of the experience was getting to pick up some Darija al
           style="display: block; width: 100%; height: auto; max-height: none; aspect-ratio: auto; object-fit: contain;">
         <figcaption>A page of my Darija notes.</figcaption>
       </figure>
-      <br>
       </div>
     </section>
   </div>
@@ -257,8 +255,7 @@ One of my favorite parts of the experience was getting to pick up some Darija al
     <ul>
       <li>How do clinicians balance ideal biomechanical performance with long-term affordability and maintenance?</li>
       <li>Where does the financial burden fall when public insurance ceilings fall short of real fabrication costs?</li>
-      <li>What specific clinical or manufacturing bottlenecks are realistic candidates for emerging technologies like 3D printing?
-</li>
+      <li>What specific clinical or manufacturing bottlenecks are realistic candidates for emerging technologies like 3D printing?</li>
     </ul>
   </aside>
 
