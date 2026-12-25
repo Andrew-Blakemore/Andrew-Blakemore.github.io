@@ -234,7 +234,7 @@ header:
         <figcaption>Another teacher at the front of a Dar America classroom.</figcaption>
       </figure>
       <br>
-      <p>One of my favorite parts of the experience was getting to pick up some Darija along the way. We met twice a week to go over everyday words and phrases, which I put to use in the souks and other areas around town.
+      <p>One of my favorite parts of this experience was getting to pick up some Darija (the everyday spoken Arabic dialect of Morocco) along the way. The volunteers had an Arabic class that met twice a week to go over fundamental words and phrases, which I put to use in the <em>souks</em> and other areas around town. Darija doesn't have an official standardized written form, so my notes utilized a mix of phonetic guesses and numbers standing in for Arabic sounds.
       </p>
       <figure class="itinerary-story__body-copy">
         <img src="/assets/img/keegan/morocco/darija-notes.webp"
