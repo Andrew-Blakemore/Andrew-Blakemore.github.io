@@ -13,10 +13,10 @@ header:
     <p class="itinerary-story__kicker">Tunisia &middot; Designed for Living</p>
     <h2>Prosthetics and Permaculture</h2>
     <p class="itinerary-story__dek">
-      About two weeks before leaving Morocco, I still hadn't picked my next stop. It came down to Tunisia or Egypt, and both were appealing for very different reasons. Egypt offered bucket-list landmarks like the pyramids, the new museum, and the temples of Luxor, as well as a much larger prosthetics and orthotics market built around sprawling urban clinics and international distribution partnerships. Tunisia, on the other hand, offered a smaller map linking Roman ruins, coastal towns, and the desert without long travel days, alongside a concentrated, hub-based rehabilitation scene with growing local medtech. In the end, I picked Tunisia for its compactness and lighter crowds.
+      With two weeks left in Morocco, I still hadn't settled on the next stop of my fellowship. It came down to Tunisia or Egypt, and both were appealing for very different reasons. Egypt offered bucket-list landmarks like the pyramids, the new Grand Egyptian Museum, and the temples of Luxor, as well as a much larger prosthetics and orthotics market built around sprawling urban clinics and international distribution partnerships. Tunisia, on the other hand, offered a smaller map linking Roman ruins, coastal towns, and the desert without long travel days, alongside a concentrated, hub-based rehabilitation scene with growing local medtech. In the end, I picked Tunisia for its compactness and lighter crowds.
     </p>
     <p class="itinerary-story__dek" style="margin-top: 1rem;">
-      It turned out to be one of the most fulfilling stops on my fellowship so far. On the clinical and engineering side, my visits to Cure Bionics and the prosthetics/orthotics institute brought perspectives I hadn't seen elsewhere on the trip, especially around localized manufacturing and practical adaptation. The everyday immersion was just as memorable. For two weeks, I stayed at an educational farm and café in Mornag, about 40 minutes outside Tunis, helping with social media, luncheons, permaculture workshops, and animal care. Making content gave me a front-row seat to the rhythm of rural life, from ingredient prep and behind-the-scenes cooking for Tunisian dishes to watching the owner navigate the realities of running a small business in Tunisia.
+      It turned out to be one of the most fulfilling stops on my journey so far. On the engineering and clinical side, my visits to Cure Bionics and the <em>Centre d'Appareillage Orthopédique</em> brought perspectives I hadn't seen elsewhere on the trip, especially around localized manufacturing and practical adaptation. But the everyday immersion was just as memorable. For two weeks, I stayed at an educational farm and café in Mornag, about 40 minutes outside Tunis, helping with social media, luncheons, permaculture workshops, and animal care. My role as a content creator gave me a front-row seat to the rhythm of rural life, from ingredient prep and behind-the-scenes cooking for Tunisian dishes to watching the owner navigate the realities of running a small business in Tunisia.
     </p>
     <aside class="itinerary-story__note" aria-label="Field note">
       <p class="itinerary-story__note-label"><strong>Field Note</strong></p>
@@ -61,7 +61,7 @@ header:
       <div class="itinerary-story__opening-copy">
         <h2>A Homegrown Myoelectric Hub in Sousse</h2>
         <p>
-          I visited the Cure Bionics design facility, housed inside an innovation park in Sousse, where I spoke with its founder and CEO.
+          Around 7 a.m. on a Tuesday morning, I walked into town from the farm where I was staying and caught a shared taxi, or <em>taxi jama'i</em>, from Mornag to Tunis. Once in Tunis, I headed to the louage station and bought a ticket down to Sousse, riding south for about an hour and 45 minutes with a van full of local commuters. After arriving in Sousse, I spent a few hours wandering the medina and the old town before checking into my hostel. From there, I made my way to an innovation park in the city, where I visited the Cure Bionics headquarters and spoke with its founder and CEO.
         </p>
 
         <figure class="itinerary-story__body-copy" style="margin-bottom: 1.5rem;">
