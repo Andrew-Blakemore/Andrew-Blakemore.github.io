@@ -24,7 +24,7 @@ header:
     </aside>
     <nav class="itinerary-story__index itinerary-story__visit-index" aria-label="Tunisia experiences" data-itinerary-visit-nav>
       <a class="is-active" id="tab-cure-bionics" href="#cure-bionics" aria-controls="cure-bionics-report">Cure Bionics</a>
-      <a id="tab-manouba" href="#manouba" aria-controls="manouba-report">Centre d'Appareillage Orthopédique</a>
+      <a id="tab-manouba" href="#manouba" aria-controls="manouba-report"><em>Centre d'Appareillage Orthopédique</em></a>
       <a id="tab-el-berima" href="#el-berima" aria-controls="el-berima-report">El Berima</a>
     </nav>
     <div class="itinerary-story__visit-profiles" data-itinerary-visit-group>
@@ -38,7 +38,7 @@ header:
       </section>
       <section class="itinerary-story__visit-profile" id="manouba" data-itinerary-visit="manouba" hidden>
         <dl class="itinerary-story__facts">
-          <div><dt>Organization</dt><dd>Centre d’Appareillage Orthopédique</dd></div>
+          <div><dt>Organization</dt><dd><em>Centre d’Appareillage Orthopédique</em></dd></div>
           <div><dt>City</dt><dd>Manouba</dd></div>
           <div><dt>Scope</dt><dd>Prosthetics and orthotics</dd></div>
           <div><dt>Date visited</dt><dd>December 29, 2026</dd></div>
@@ -184,7 +184,7 @@ header:
     </section>
     <section class="itinerary-story__section itinerary-story__section--opening">
       <div class="itinerary-story__opening-copy">
-        <h2>Lower-Limb Devices and In-House Printing</h2>
+        <h2>Lower-Limb Components and In-House Printing</h2>
         <p>
           Cure Bionics' lower-limb line includes the Hasdrubal Polycentric Knee and the Hasdrubal Articulated Foot. The Hasdrubal Polycentric Knee is a mechanical multi-axis adult knee that uses linked pivot points to stay stable while standing and effectively shorten the shin slightly as the leg swings forward to help clear the ground. The Hasdrubal Articulated Foot pairs with it as a mechanical ankle-foot joint built to pivot smoothly while walking.
         </p>
@@ -280,7 +280,7 @@ header:
       <p class="itinerary-story__eyebrow">The journey continues</p>
       <h2>On to Rwanda</h2>
       <p>
-        Next up, I leave Tunis for sub-Saharan Africa to see how prosthetics care takes shape in Kigali, Rwanda.
+        Next up, I leave Tunis for sub-Saharan Africa to see how prosthetic care takes shape in Kigali, Rwanda.
       </p>
     </div>
     <a class="itinerary-story__button" href="/keegan-traveling-fellowship/">
