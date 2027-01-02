@@ -197,22 +197,22 @@ header:
           Cure Bionics' lower-limb line includes the Hasdrubal Polycentric Knee and the Hasdrubal Articulated Foot. The Hasdrubal Polycentric Knee is a mechanical multi-axis adult knee that uses linked pivot points to stay stable while standing and effectively shorten the shin slightly as the leg swings forward to help clear the ground. The Hasdrubal Articulated Foot pairs with it as a mechanical ankle-foot joint built to pivot smoothly while walking.
         </p>
         <p>
-          Their sockets are FDM printed on machines the team builds in-house, avoiding the steep equipment and material costs of commercial systems like Formlabs that would otherwise get passed along to patients.
+          Their sockets are FDM printed on machines that the team builds in-house to avoid the steep equipment and material costs of commercial systems like Formlabs that would otherwise get passed along to patients.
         </p>
         <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: center; margin-bottom: 1.5rem;">
           <figure class="itinerary-story__body-copy" style="margin: 0;">
             <img src="/assets/img/keegan/tunisia/3d-printed-transtibial-socket-1.webp"
-              alt="Black below-knee socket with fine horizontal lines across the shell and a Cure Bionics emblem above the metal connector."
+              alt="A black 3D-printed transtibial socket."
               width="1152" height="1536" loading="lazy" decoding="async"
               style="width: 100%; height: auto; max-height: none; object-fit: contain;">
-            <figcaption>The fine bands around this below-knee socket show where the printer laid down successive layers of filament.</figcaption>
+            <figcaption>A black 3D-printed transtibial socket</figcaption>
           </figure>
           <figure class="itinerary-story__body-copy" style="margin: 0;">
             <img src="/assets/img/keegan/tunisia/3d-printed-transtibial-socket-2.webp"
               alt="View into the black socket showing the thickness of the printed wall and a curved cutout between the taller sides."
               width="1229" height="1536" loading="lazy" decoding="async"
               style="width: 100%; height: auto; max-height: none; object-fit: contain;">
-            <figcaption>Looking into the same socket, you can see its trim line, the shaped upper edge that dips between the two taller sidewalls.</figcaption>
+            <figcaption>A closer look at the trim line of the black 3D-printed transtibial socket.</figcaption>
           </figure>
         </div>
         <p>
@@ -242,14 +242,14 @@ header:
       <div class="itinerary-story__opening-copy">
         <h2>A Vision for the Future</h2>
         <p>
-          The founder shared his vision for the future of prosthetic care, built around automating the workflow, decentralizing manufacturing, and localizing care close to the patient. He imagines a setup where custom prostheses can be scanned, generated, and printed on the spot, with everything needed to fit a patient packed inside the area of a van interior. Instead of asking amputees to spend a full day traveling to a major city for casting and then repeating the trip weeks later for delivery, a mobile clinic could bring digital scanning, fast socket generation, and local fabrication straight to underserved towns.
+          The founder shared his vision for the future of prosthetic care, built around automating workflow, decentralizing manufacturing, and localizing care close to the patient. He imagines a setup where custom prostheses can be scanned, generated, and printed on the spot, compact enough to fit inside a space no bigger than a van. Instead of asking amputees to spend a full day traveling to a major city for casting and then repeating the trip weeks later for delivery, a mobile clinic could bring digital scanning and fast, local fabrication straight to underserved towns.
         </p>
         <figure class="itinerary-story__body-copy">
           <img src="/assets/img/keegan/tunisia/cure-bionics-wall-logo.webp"
             alt="Raised green Cure Bionics lettering and an interlocking emblem on a white wall."
             width="1536" height="1229" loading="lazy" decoding="async"
             style="width: auto; max-width: 100%; height: auto; object-fit: contain;">
-          <figcaption>The green emblem on the wall in Sousse also appears on the printed socket and the Flow display stand.</figcaption>
+          <figcaption>The Cure Bionics logo on the wall at the Sousse office.</figcaption>
         </figure>
       </div>
     </section>
