@@ -34,7 +34,7 @@ header:
           <div><dt>Organization</dt><dd>Cure Bionics</dd></div>
           <div><dt>City</dt><dd>Sousse</dd></div>
           <div><dt>Scope</dt><dd>Prosthetic design and manufacturing</dd></div>
-          <div><dt>Date visited</dt><dd>December 2026</dd></div>
+          <div><dt>Date visited</dt><dd>December 22, 2026</dd></div>
         </dl>
       </section>
       <section class="itinerary-story__visit-profile" id="manouba" data-itinerary-visit="manouba" hidden>
@@ -42,7 +42,7 @@ header:
           <div><dt>Organization</dt><dd>Centre d’Appareillage Orthopédique</dd></div>
           <div><dt>City</dt><dd>Manouba</dd></div>
           <div><dt>Scope</dt><dd>Prosthetics and orthotics</dd></div>
-          <div><dt>Date visited</dt><dd>December 2026</dd></div>
+          <div><dt>Date visited</dt><dd>December 29, 2026</dd></div>
         </dl>
       </section>
       <section class="itinerary-story__visit-profile" id="el-berima" data-itinerary-visit="el-berima" hidden>
