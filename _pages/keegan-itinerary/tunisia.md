@@ -25,7 +25,7 @@ header:
 
     <nav class="itinerary-story__index itinerary-story__visit-index" aria-label="Tunisia experiences" data-itinerary-visit-nav>
       <a class="is-active" id="tab-cure-bionics" href="#cure-bionics" aria-controls="cure-bionics-report">Cure Bionics</a>
-      <a id="tab-manouba" href="#manouba" aria-controls="manouba-report">Manouba Institute</a>
+      <a id="tab-manouba" href="#manouba" aria-controls="manouba-report">Centre d'Appareillage Orthopédique</a>
       <a id="tab-el-berima" href="#el-berima" aria-controls="el-berima-report">El Berima</a>
     </nav>
     <div class="itinerary-story__visit-profiles" data-itinerary-visit-group>
@@ -61,7 +61,7 @@ header:
       <div class="itinerary-story__opening-copy">
         <h2>A Homegrown Myoelectric Hub in Sousse</h2>
         <p>
-          Around 7 a.m. on a Tuesday morning, I walked into town from the farm where I was staying and caught a shared taxi, or <em>taxi jama'i</em>, from Mornag to Tunis. Once in Tunis, I headed to the louage station and bought a ticket down to Sousse, riding south for about an hour and 45 minutes with a van full of local commuters. After arriving in Sousse, I spent a few hours wandering the medina and the old town before checking into my hostel. From there, I made my way to an innovation park in the city, where I visited the Cure Bionics headquarters and spoke with its founder and CEO.
+          Around 7 a.m. on a Tuesday morning, I walked into town from the farm where I was staying and caught a shared taxi, or <em>taxi jama'i</em>, from Mornag to Tunis. Once in Tunis, I headed to the louage station and bought a ticket down to Sousse, then rode south for about an hour and 45 minutes with a van full of local commuters. After arriving in Sousse, I spent a few hours wandering the medina and the old town before checking into my hostel. From there, I made my way to an innovation park in the city, where I visited the Cure Bionics headquarters and spoke with its founder and CEO.
         </p>
 
         <figure class="itinerary-story__body-copy" style="margin-bottom: 1.5rem;">
