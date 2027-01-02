@@ -98,7 +98,7 @@ header:
 
     <section class="itinerary-story__section itinerary-story__section--opening">
       <div class="itinerary-story__opening-copy">
-        <h2>Upper-Limb Devices</h2>
+        <h2>Hands, Elbows, and Modular Tools</h2>
         <p>
           Cure Bionics stands apart for its focus on upper-limb devices, which vary far more from person to person than lower-limb prostheses. Factors like amputation level and residual limb length dictate how a socket stays on, changing whether a figure-eight harness, anatomical self-suspension around the elbow, or vacuum suction is feasible. Because hands have so many more joints and daily jobs than feet, activity level, profession, daily environment, and personal preference shape the device choice even more.
         </p>
@@ -125,7 +125,7 @@ header:
             <source src="/assets/videos/keegan/MyoSetup-app-demo.webm" type="video/webm">
             <a href="/assets/videos/keegan/MyoSetup-app-demo.webm">Open the MyoSetup demonstration.</a>
           </video>
-          <figcaption>MyoSetup displays the Hannibal hand’s battery level and temperature on the phone. The same screen has a button to start automatic calibration.</figcaption>
+          <figcaption>MyoSetup displays the Hannibal hand’s battery level and temperature on the phone. From the same screen, users can switch grip modes and adjust hand settings.</figcaption>
         </figure>
         <p>
           One of the hardest parts of fitting a myoelectric limb is myoelectric control training, where a user learns to isolate specific muscle contractions and map them cleanly to hand commands. Before the Hannibal is even built, clinicians use MyoFinder, a small diagnostic muscle-signal reader, to test signal strength on the skin and pinpoint the best spots for electrodes. Patients then wear MyoLink, a portable Bluetooth muscle-sensor unit that sends live contractions to MyoSense, a mobile training app on phones, tablets, or TVs.
@@ -153,7 +153,7 @@ header:
             alt="A black paddle-shaped attachment and a wooden-handled table tennis paddle sit upright on a Flow display stand."
             width="1437" height="1536" loading="lazy" decoding="async"
             style="width: auto; max-width: 100%; height: auto; object-fit: contain;">
-          <figcaption>The Flow display pairs a paddle-shaped attachment on the left with an adapter that holds a standard table tennis paddle by its handle on the right.</figcaption>
+          <figcaption>This Flow display compares a paddle-shaped attachment on the left with an adapter that holds a standard table tennis paddle by its handle on the right.</figcaption>
         </figure>
         <p>
           Cure Bionics' upper-limb line also includes the Angel cosmetic hand, along with both the Hannibal electronic elbow and Hannibal mechanical elbow.
@@ -186,7 +186,7 @@ header:
         </figure>
         {% endif %}
 
-        <p>I was told that Cure Bionics is planning to launch a bionic hand soon.</p>
+        <p>I was also told that Cure Bionics is planning to launch a bionic hand soon.</p>
       </div>
     </section>
 
