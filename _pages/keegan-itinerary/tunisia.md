@@ -111,7 +111,7 @@ header:
         <figure class="itinerary-story__body-copy" style="margin-bottom: 1.5rem;">
           <img src="/assets/img/keegan/tunisia/hannibal-myoelectric-hand-socket.webp"
             alt="The black forearm socket faces the camera, with gold-colored contacts on its inner walls, a dial on top, and the prosthetic hand extending behind it."
-            width="994" height="1536" loading="lazy" decoding="async"
+            width="2560" height="3956" loading="lazy" decoding="async"
             style="width: auto; max-width: 100%; height: auto; object-fit: contain;">
           <figcaption>The gold-colored contacts inside the Hannibal socket pick up the wearer’s muscle signals. The dial on the outside adjusts the fit.</figcaption>
         </figure>
