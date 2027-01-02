@@ -11,7 +11,7 @@ header:
 <div class="itinerary-story itinerary-story--field-report" data-itinerary-visit-switcher>
   <header class="itinerary-story__intro">
     <p class="itinerary-story__kicker">Tunisia &middot; Designed for Living</p>
-    <h2>Prosthetics and Permaculture</h2>
+    <h2>Made-to-Order</h2>
     <p class="itinerary-story__dek">
       With two weeks left in Morocco, I still hadn't settled on the next stop of my fellowship. It came down to Egypt or Tunisia, and both were appealing for very different reasons. Egypt offered bucket-list landmarks like the pyramids, the new Grand Egyptian Museum, and the temples of Luxor, as well as a much larger prosthetics and orthotics market built around sprawling urban clinics and international distribution partnerships. Tunisia, on the other hand, offered a smaller map linking Roman ruins, coastal towns, and the desert without long travel days, alongside a concentrated, hub-based rehabilitation scene with growing local medtech. In the end, I picked Tunisia for its compactness and lighter crowds.
     </p>
@@ -48,7 +48,7 @@ header:
         <dl class="itinerary-story__facts">
           <div><dt>Host</dt><dd>El Berima</dd></div>
           <div><dt>Town</dt><dd>Mornag</dd></div>
-          <div><dt>Activity</dt><dd>Social media and farm work</dd></div>
+          <div><dt>Activity</dt><dd>Social media management and farm work</dd></div>
           <div><dt>Duration</dt><dd>Two weeks</dd></div>
         </dl>
       </section>
