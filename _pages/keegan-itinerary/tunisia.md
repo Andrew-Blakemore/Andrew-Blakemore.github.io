@@ -22,7 +22,6 @@ header:
       <p class="itinerary-story__note-label"><strong>Field Note</strong></p>
       <p class="itinerary-story__note-text"><em>This account reflects my own observations and interpretations as an independent observer and does not represent the views or official positions of Cure Bionics, Cure Care, the Centre d'Appareillage Orthopédique (CAO), or their staff. Perspectives from our conversations are shared as I understood them, names have been omitted, and this page has not been reviewed or endorsed by any of those organizations.</em></p>
     </aside>
-
     <nav class="itinerary-story__index itinerary-story__visit-index" aria-label="Tunisia experiences" data-itinerary-visit-nav>
       <a class="is-active" id="tab-cure-bionics" href="#cure-bionics" aria-controls="cure-bionics-report">Cure Bionics</a>
       <a id="tab-manouba" href="#manouba" aria-controls="manouba-report">Centre d'Appareillage Orthopédique</a>
@@ -142,7 +141,7 @@ header:
           During my visit, I also saw a bit of the Flow system developed by Cure Bionics, which consists of a modular set of interchangeable terminal tools that attach to the prosthesis for sports and other activities. While the concept of swapping activity-specific tools dates back to 1979 with legacy clinical pioneers like Fillauer TRS, Cure Bionics belongs to a recent 2018 to 2021 wave of startups rethinking the entire interface through 3D printing and accessible design.
         </p>
         <p>
-          A notable parallel in this new generation is the UK-based company Koalaa, whom I was in touch with while in London, though our schedules prevented an in-person meeting. Both companies focus on low-cost, modular activity tools, yet they approach socket design differently. Cure Bionics integrates its Flow attachments into an adjustable, 3D-printed forearm, whereas Koalaa eliminates rigid structures entirely in favor of breathable, slip-on fabric sleeves with snap-in tool docks.
+          A notable parallel in this new generation is the UK-based company Koalaa, whose team I was in touch with while in London, though our schedules prevented an in-person meeting. Both companies focus on low-cost, modular activity tools, yet they approach socket design differently. Cure Bionics integrates its Flow attachments into an adjustable, 3D-printed forearm, whereas Koalaa eliminates rigid structures entirely in favor of breathable, slip-on fabric sleeves with snap-in tool docks.
         </p>
         <figure class="itinerary-story__body-copy" style="margin-bottom: 1.5rem;">
           <img src="/assets/img/keegan/tunisia/flow-system-attachments.webp"
@@ -190,7 +189,7 @@ header:
           Cure Bionics' lower-limb line includes the Hasdrubal Polycentric Knee and the Hasdrubal Articulated Foot. The Hasdrubal Polycentric Knee is a mechanical multi-axis adult knee that uses linked pivot points to stay stable while standing and effectively shorten the shin slightly as the leg swings forward to help clear the ground. The Hasdrubal Articulated Foot pairs with it as a mechanical ankle-foot joint built to pivot smoothly while walking.
         </p>
         <p>
-          Their sockets are FDM printed on machines that the team builds in-house to avoid the steep equipment and material costs of commercial systems like Formlabs that would otherwise get passed along to patients.
+          Their sockets are FDM-printed on machines that the team builds in-house to avoid the steep equipment and material costs of commercial systems like Formlabs that would otherwise get passed along to patients.
         </p>
         <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: center; margin-bottom: 1.5rem;">
           <figure class="itinerary-story__body-copy" style="margin: 0;">
@@ -198,7 +197,7 @@ header:
               alt="A black 3D-printed transtibial socket."
               width="1152" height="1536" loading="lazy" decoding="async"
               style="width: 100%; height: auto; max-height: none; object-fit: contain;">
-            <figcaption>A black 3D-printed transtibial socket</figcaption>
+            <figcaption>A black 3D-printed transtibial socket.</figcaption>
           </figure>
           <figure class="itinerary-story__body-copy" style="margin: 0;">
             <img src="/assets/img/keegan/tunisia/3d-printed-transtibial-socket-2.webp"
