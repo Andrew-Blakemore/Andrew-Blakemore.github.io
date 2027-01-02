@@ -163,7 +163,7 @@ author_profile: false
       lon: 10.1658,
       summary: "December 8 – December 31, 2026",
       url: "{{ '/keegan-traveling-fellowship/tunisia/' | relative_url }}",
-      published: false,
+      published: true,
       route: true
     },
     {
