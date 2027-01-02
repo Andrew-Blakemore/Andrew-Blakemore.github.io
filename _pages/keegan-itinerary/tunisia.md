@@ -5,8 +5,7 @@ layout: itinerary
 classes: wide custom-page
 author_profile: false
 header:
-  # Temporary header photo until a country photograph is chosen.
-  image: /assets/img/keegan/tunisia/cure-bionics-wall-logo.webp
+  image: /assets/img/keegan/tunisia/mornag-header.webp
 ---
 
 <div class="itinerary-story itinerary-story--field-report" data-itinerary-visit-switcher>
@@ -14,7 +13,7 @@ header:
     <p class="itinerary-story__kicker">Tunisia &middot; Designed for Living</p>
     <h2>Prosthetics and Permaculture</h2>
     <p class="itinerary-story__dek">
-      About two weeks before leaving Morocco, I still hadn't picked my next stop. It came down to Tunisia or Egypt, and both were appealing for very different reasons. Egypt offered bucket-list landmarks like the pyramids, the Grand Egyptian Museum, and the temples of Luxor, as well as a much larger prosthetics and orthotics market built around sprawling urban clinics and international distribution partnerships. Tunisia, on the other hand, offered a smaller map linking Roman ruins, coastal towns, and the desert without long travel days, alongside a concentrated, hub-based rehabilitation scene with growing local medtech. In the end, I picked Tunisia for its compactness and lighter crowds.
+      About two weeks before leaving Morocco, I still hadn't picked my next stop. It came down to Tunisia or Egypt, and both were appealing for very different reasons. Egypt offered bucket-list landmarks like the pyramids, the new museum, and the temples of Luxor, as well as a much larger prosthetics and orthotics market built around sprawling urban clinics and international distribution partnerships. Tunisia, on the other hand, offered a smaller map linking Roman ruins, coastal towns, and the desert without long travel days, alongside a concentrated, hub-based rehabilitation scene with growing local medtech. In the end, I picked Tunisia for its compactness and lighter crowds.
     </p>
     <p class="itinerary-story__dek" style="margin-top: 1rem;">
       It turned out to be one of the most fulfilling stops on my fellowship so far. On the clinical and engineering side, my visits to Cure Bionics and the prosthetics/orthotics institute brought perspectives I hadn't seen elsewhere on the trip, especially around localized manufacturing and practical adaptation. The everyday immersion was just as memorable. For two weeks, I stayed at an educational farm and café in Mornag, about 40 minutes outside Tunis, helping with social media, luncheons, permaculture workshops, and animal care. Making content gave me a front-row seat to the rhythm of rural life, from ingredient prep and behind-the-scenes cooking for Tunisian dishes to watching the owner navigate the realities of running a small business in Tunisia.
