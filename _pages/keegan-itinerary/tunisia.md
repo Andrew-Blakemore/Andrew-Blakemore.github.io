@@ -20,7 +20,7 @@ header:
     </p>
     <aside class="itinerary-story__note" aria-label="Field note">
       <p class="itinerary-story__note-label"><strong>Field Note</strong></p>
-      <p class="itinerary-story__note-text"><em>This account reflects what I saw during my visits and how I understood our conversations. I’ve omitted the names of the people I met for their privacy.</em></p>
+      <p class="itinerary-story__note-text"><em>This account reflects my own observations and interpretations as an independent observer and does not represent the views or official positions of Cure Bionics, Cure Care, the Centre d'Appareillage Orthopédique (CAO), or their staff. Perspectives from our conversations are shared as I understood them, names have been omitted, and this page has not been reviewed or endorsed by any of those organizations.</em></p>
     </aside>
 
     <nav class="itinerary-story__index itinerary-story__visit-index" aria-label="Tunisia experiences" data-itinerary-visit-nav>
