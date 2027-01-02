@@ -13,7 +13,7 @@ header:
     <p class="itinerary-story__kicker">Tunisia &middot; Designed for Living</p>
     <h2>Prosthetics and Permaculture</h2>
     <p class="itinerary-story__dek">
-      With two weeks left in Morocco, I still hadn't settled on the next stop of my fellowship. It came down to Tunisia or Egypt, and both were appealing for very different reasons. Egypt offered bucket-list landmarks like the pyramids, the new Grand Egyptian Museum, and the temples of Luxor, as well as a much larger prosthetics and orthotics market built around sprawling urban clinics and international distribution partnerships. Tunisia, on the other hand, offered a smaller map linking Roman ruins, coastal towns, and the desert without long travel days, alongside a concentrated, hub-based rehabilitation scene with growing local medtech. In the end, I picked Tunisia for its compactness and lighter crowds.
+      With two weeks left in Morocco, I still hadn't settled on the next stop of my fellowship. It came down to Egypt or Tunisia, and both were appealing for very different reasons. Egypt offered bucket-list landmarks like the pyramids, the new Grand Egyptian Museum, and the temples of Luxor, as well as a much larger prosthetics and orthotics market built around sprawling urban clinics and international distribution partnerships. Tunisia, on the other hand, offered a smaller map linking Roman ruins, coastal towns, and the desert without long travel days, alongside a concentrated, hub-based rehabilitation scene with growing local medtech. In the end, I picked Tunisia for its compactness and lighter crowds.
     </p>
     <p class="itinerary-story__dek" style="margin-top: 1rem;">
       It turned out to be one of the most fulfilling stops on my journey so far. On the engineering and clinical side, my visits to Cure Bionics and the <em>Centre d'Appareillage Orthopédique</em> brought perspectives I hadn't seen elsewhere on the trip, especially around localized manufacturing and practical adaptation. But the everyday immersion was just as memorable. For two weeks, I stayed at an educational farm and café in Mornag, about 40 minutes outside Tunis, helping with social media, luncheons, permaculture workshops, and animal care. My role as a content creator gave me a front-row seat to the rhythm of rural life, from ingredient prep and behind-the-scenes cooking for Tunisian dishes to watching the owner navigate the realities of running a small business in Tunisia.
@@ -63,7 +63,6 @@ header:
         <p>
           Around 7 a.m. on a Tuesday morning, I walked into town from the farm where I was staying and caught a shared taxi, or <em>taxi jama'i</em>, from Mornag to Tunis. Once in Tunis, I headed to the louage station and bought a ticket down to Sousse, then rode south for about an hour and 45 minutes with a van full of local commuters. After arriving in Sousse, I spent a few hours wandering the medina and the old town before checking into my hostel. From there, I made my way to an innovation park in the city, where I visited the Cure Bionics headquarters and spoke with its founder and CEO.
         </p>
-
         <figure class="itinerary-story__body-copy" style="margin-bottom: 1.5rem;">
           <img src="/assets/img/keegan/tunisia/soft-tech-building-directory.webp"
             alt="French and Arabic directory headed “La Pépinière,” with the Cure name and logo at the right of the ground-floor listings."
@@ -71,7 +70,6 @@ header:
             style="width: auto; max-width: 100%; height: auto; object-fit: contain;">
           <figcaption>The Soft.Tech incubator in Sousse lists Cure Bionics as “Cure” under R.D.C., short for <em lang="fr">rez-de-chaussée</em>, or ground floor.</figcaption>
         </figure>
-
         <p>
           Founded in 2018, Cure Bionics designs and manufactures 3D-printed, muscle-controlled upper-limb prostheses alongside mechanical lower-limb components and connected rehabilitation software. Rather than relying purely on expensive European imports that can take weeks or months to arrive and repair, the company builds its hardware locally and sees patients directly through its affiliated Cure Care clinics in Sousse and Tunis. It also holds a rare regulatory footprint for the region, with CE-certified products built under an ISO 13485 quality management system and approved for reimbursement through Tunisia's national health insurance fund (CNAM), making it one of the few internationally certified myoelectric prosthesis manufacturers on the continent.
         </p>
@@ -80,7 +78,6 @@ header:
         </p>
       </div>
     </section>
-
     <section class="itinerary-story__section itinerary-story__section--opening">
       <div class="itinerary-story__opening-copy">
         <h2>An Innovative Workflow</h2>
@@ -95,7 +92,6 @@ header:
         </p>
       </div>
     </section>
-
     <section class="itinerary-story__section itinerary-story__section--opening">
       <div class="itinerary-story__opening-copy">
         <h2>Hands, Elbows, and Modular Tools</h2>
@@ -174,7 +170,6 @@ header:
             <figcaption>Up close, the Angel hand has fine creases at the knuckles and individually shaped fingernails.</figcaption>
           </figure>
         </div>
-
         {% assign elbow_photo = site.static_files | where: "path", "/assets/img/keegan/tunisia/hannibal-mechanical-elbow.webp" | first %}
         {% if elbow_photo %}
         <figure class="itinerary-story__body-copy" style="margin-bottom: 1.5rem;">
@@ -185,11 +180,9 @@ header:
           <figcaption>The mechanical version of the Hannibal elbow, one of the upper-limb components Cure Bionics makes in Sousse.</figcaption>
         </figure>
         {% endif %}
-
         <p>I was also told that Cure Bionics is planning to launch a bionic hand soon.</p>
       </div>
     </section>
-
     <section class="itinerary-story__section itinerary-story__section--opening">
       <div class="itinerary-story__opening-copy">
         <h2>Lower-Limb Devices and In-House Printing</h2>
@@ -237,7 +230,6 @@ header:
         </div>
       </div>
     </section>
-
     <section class="itinerary-story__section itinerary-story__section--opening">
       <div class="itinerary-story__opening-copy">
         <h2>A Vision for the Future</h2>
@@ -253,7 +245,7 @@ header:
         </figure>
       </div>
     </section>
-
+    
     <!-- Optional “Questions carried forward” block for the Cure Bionics visit.
     <aside class="itinerary-story__next">
       <div>
@@ -284,11 +276,13 @@ header:
       </div>
     </section>
   </div>
-
-  <footer class="itinerary-story__footer">
+    <footer class="itinerary-story__footer">
     <div>
       <p class="itinerary-story__eyebrow">The journey continues</p>
       <h2>On to Rwanda</h2>
+      <p>
+        Next up, I leave Tunis for sub-Saharan Africa to see how prosthetics care takes shape in Kigali, Rwanda.
+      </p>
     </div>
     <a class="itinerary-story__button" href="/keegan-traveling-fellowship/">
       Return to the map <i class="fas fa-arrow-right" aria-hidden="true"></i>
